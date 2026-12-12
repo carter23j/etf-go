@@ -26,6 +26,6 @@ for market,company,quote in [
     print(market, 'company keys',list(companies[0]),'quote keys',list(quotes[0]),'matched',len(found))
     if len(found)<100: raise RuntimeError(f'Incomplete {market} coverage: {len(found)}')
     rows.extend(found)
-rows=sorted(rows,key=lambda x:x['cap'],reverse=True)[:100]
+rows=sorted(rows,key=lambda x:x['cap'],reverse=True)
 for i,r in enumerate(rows,1): r['rank']=i
 pathlib.Path('stocks.json').write_text(json.dumps(dict(fetchedAt=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date().isoformat(),stocks=rows),ensure_ascii=False),encoding='utf-8')
