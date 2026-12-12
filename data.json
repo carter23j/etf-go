@@ -1,0 +1,3764 @@
+[
+  {
+    "code": "00400A",
+    "name": "主動國泰動能高息",
+    "date": "2026-04-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.28,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00401A",
+    "name": "主動摩根台灣鑫收",
+    "date": "2026-04-10",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.68,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00402A",
+    "name": "主動安聯美國科技",
+    "date": "2026-06-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.19,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00403A",
+    "name": "主動統一升級50",
+    "date": "2026-05-12",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 7.37,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00404A",
+    "name": "主動聯博動能50",
+    "date": "2026-06-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 7.35,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00405A",
+    "name": "主動富邦台灣龍耀",
+    "date": "2026-06-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 5.92,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00406A",
+    "name": "主動中信台灣收益",
+    "date": "2026-06-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.05,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00407A",
+    "name": "主動凱基台灣",
+    "date": "2026-06-24",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.65,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00408A",
+    "name": "主動第一金優股息",
+    "date": "2026-07-15",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.93,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00409A",
+    "name": "主動復華全球50",
+    "date": "2026-09-02",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.62,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00410A",
+    "name": "主動永豐科技趨勢",
+    "date": "2026-08-03",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.16,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00412A",
+    "name": "主動安聯亞半導體",
+    "date": "2026-10-13",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.62,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00413A",
+    "name": "主動玉山關鍵科技",
+    "date": "2026-11-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.52,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00415A",
+    "name": "主動群益核心50",
+    "date": "2026-10-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.44,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00416A",
+    "name": "主動台新臺灣中小",
+    "date": "2026-11-03",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 7.26,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00418A",
+    "name": "主動復華台灣新星",
+    "date": "2026-11-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 7.74,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00419A",
+    "name": "主動施羅德AI台股",
+    "date": "2026-11-26",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.51,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00420A",
+    "name": "主動野村亞洲科技",
+    "date": "2026-11-19",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.54,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00421A",
+    "name": "主動摩根日本鑫收",
+    "date": "2026-12-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.59,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00422A",
+    "name": "主動摩根歐洲鑫收",
+    "date": "2026-12-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.77,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00423A",
+    "name": "主動聯博全球高息",
+    "date": "2026-12-10",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.71,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00425A",
+    "name": "主動聯博未來龍頭",
+    "date": "2026-12-10",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.65,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "0050",
+    "name": "元大台灣50",
+    "date": "2003-06-30",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 86.15,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "0051",
+    "name": "元大中型100",
+    "date": "2006-08-31",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 110.15,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "0052",
+    "name": "富邦科技",
+    "date": "2006-09-12",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 49.72,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "0053",
+    "name": "元大科技市值",
+    "date": "2007-07-16",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 23.4,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "0055",
+    "name": "元大MSCI金融",
+    "date": "2007-07-16",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 39.11,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "0056",
+    "name": "元大高股息",
+    "date": "2007-12-26",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 45.0,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "0057",
+    "name": "富邦摩台",
+    "date": "2008-02-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 258.65,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "0061",
+    "name": "元大寶滬深",
+    "date": "2009-08-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 22.15,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "006203",
+    "name": "元大MSCI台灣",
+    "date": "2011-05-12",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 156.2,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "006204",
+    "name": "永豐臺灣加權",
+    "date": "2011-09-28",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 185.45,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "006205",
+    "name": "富邦上証",
+    "date": "2011-09-26",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 39.33,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "006206",
+    "name": "元大上證50",
+    "date": "2012-05-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 37.83,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "006207",
+    "name": "復華滬深",
+    "date": "2012-06-22",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 29.53,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "006208",
+    "name": "富邦台50",
+    "date": "2012-07-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 193.7,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00625K",
+    "name": "富邦上証+R",
+    "date": "2016-08-08",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00631L",
+    "name": "元大台灣50正2",
+    "date": "2014-10-31",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 21.6,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00632R",
+    "name": "元大台灣50反1",
+    "date": "2014-10-31",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.99,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00633L",
+    "name": "富邦上証正2",
+    "date": "2014-11-25",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 38.44,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00634R",
+    "name": "富邦上証反1",
+    "date": "2014-11-25",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 3.48,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00635U",
+    "name": "期元大S&P黃金",
+    "date": "2015-04-15",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 37.34,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00636",
+    "name": "國泰中國A50",
+    "date": "2015-04-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 25.03,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00636K",
+    "name": "國泰中國A50+U",
+    "date": "2017-10-24",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 7.57,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00637L",
+    "name": "元大滬深300正2",
+    "date": "2015-05-18",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 16.08,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00638R",
+    "name": "元大滬深300反1",
+    "date": "2015-05-18",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 7.54,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00639",
+    "name": "富邦深100",
+    "date": "2015-06-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.83,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00640L",
+    "name": "富邦日本正2",
+    "date": "2015-09-10",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 91.7,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00641R",
+    "name": "富邦日本反1",
+    "date": "2015-09-10",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 3.91,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00642U",
+    "name": "期元大S&P石油",
+    "date": "2015-09-07",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 28.57,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00643",
+    "name": "群益深証中小",
+    "date": "2015-12-02",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 15.18,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00643K",
+    "name": "群益深証中小+R",
+    "date": "2016-08-26",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00645",
+    "name": "富邦日本",
+    "date": "2015-11-06",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 53.85,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00646",
+    "name": "元大S&P500",
+    "date": "2015-12-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 73.25,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00647L",
+    "name": "元大S&P500正2",
+    "date": "2015-12-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 116.75,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00648R",
+    "name": "元大S&P500反1",
+    "date": "2015-12-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 4.31,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00650L",
+    "name": "復華香港正2",
+    "date": "2016-01-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 13.36,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00651R",
+    "name": "復華香港反1",
+    "date": "2016-01-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 5.85,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00652",
+    "name": "富邦印度",
+    "date": "2016-03-29",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 37.34,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00653L",
+    "name": "富邦印度正2",
+    "date": "2016-03-29",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 51.7,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00654R",
+    "name": "富邦印度反1",
+    "date": "2016-03-29",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.42,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00655L",
+    "name": "國泰中國A50正2",
+    "date": "2016-03-18",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 26.65,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00656R",
+    "name": "國泰中國A50反1",
+    "date": "2016-03-18",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.66,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00657",
+    "name": "國泰日經225",
+    "date": "2016-05-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 69.05,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00657K",
+    "name": "國泰日經225+U",
+    "date": "2017-10-24",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 20.94,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00660",
+    "name": "元大歐洲50",
+    "date": "2016-07-15",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 43.74,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00661",
+    "name": "元大日經225",
+    "date": "2016-07-15",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 75.0,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00662",
+    "name": "富邦NASDAQ",
+    "date": "2016-06-24",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 21.85,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00663L",
+    "name": "國泰臺灣加權正2",
+    "date": "2016-07-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 60.45,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00664R",
+    "name": "國泰臺灣加權反1",
+    "date": "2016-07-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 1.93,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00665L",
+    "name": "富邦恒生國企正2",
+    "date": "2016-08-05",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 7.6,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00666R",
+    "name": "富邦恒生國企反1",
+    "date": "2016-08-05",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.06,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00668",
+    "name": "國泰美國道瓊",
+    "date": "2016-10-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 59.3,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00668K",
+    "name": "國泰美國道瓊+U",
+    "date": "2017-10-24",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 18.02,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00669R",
+    "name": "國泰美國道瓊反1",
+    "date": "2016-10-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 5.73,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00670L",
+    "name": "富邦NASDAQ正2",
+    "date": "2017-02-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 146.0,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00671R",
+    "name": "富邦NASDAQ反1",
+    "date": "2017-02-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 2.75,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00673R",
+    "name": "期元大S&P原油反1",
+    "date": "2016-10-07",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.67,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00674R",
+    "name": "期元大S&P黃金反1",
+    "date": "2016-10-07",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 33.51,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00675L",
+    "name": "富邦臺灣加權正2",
+    "date": "2016-10-05",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 181.25,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00676R",
+    "name": "富邦臺灣加權反1",
+    "date": "2016-10-05",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.59,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00678",
+    "name": "群益那斯達克生技",
+    "date": "2017-01-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 47.22,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00680L",
+    "name": "元大美債20正2",
+    "date": "2017-01-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.44,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00681R",
+    "name": "元大美債20反1",
+    "date": "2017-01-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 21.89,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00682U",
+    "name": "期元大美元指數",
+    "date": "2017-03-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 21.9,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00683L",
+    "name": "期元大美元指正2",
+    "date": "2017-03-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 24.38,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00684R",
+    "name": "期元大美元指反1",
+    "date": "2017-03-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.23,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00685L",
+    "name": "群益臺灣加權正2",
+    "date": "2017-03-30",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.98,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00686R",
+    "name": "群益臺灣加權反1",
+    "date": "2017-03-30",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 1.18,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00688L",
+    "name": "國泰20年美債正2",
+    "date": "2017-04-13",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.42,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00689R",
+    "name": "國泰20年美債反1",
+    "date": "2017-04-13",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 23.06,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00690",
+    "name": "兆豐藍籌30",
+    "date": "2017-03-31",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 57.6,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00692",
+    "name": "富邦公司治理",
+    "date": "2017-05-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 73.0,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00693U",
+    "name": "期街口S&P黃豆",
+    "date": "2017-04-25",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 22.88,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00700",
+    "name": "富邦恒生國企",
+    "date": "2017-07-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 16.28,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00701",
+    "name": "國泰股利精選30",
+    "date": "2017-08-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 38.57,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00702",
+    "name": "國泰標普低波高息",
+    "date": "2017-08-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 25.52,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00703",
+    "name": "台新MSCI中國",
+    "date": "2017-08-10",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 17.55,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00706L",
+    "name": "期元大S&P日圓正2",
+    "date": "2017-09-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 18.13,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00707R",
+    "name": "期元大S&P日圓反1",
+    "date": "2017-09-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 33.02,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00708L",
+    "name": "期元大S&P黃金正2",
+    "date": "2017-09-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 53.7,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00709",
+    "name": "富邦歐洲",
+    "date": "2017-08-15",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 39.37,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00710B",
+    "name": "復華彭博非投等債",
+    "date": "2017-08-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 18.95,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00711B",
+    "name": "復華彭博新興債",
+    "date": "2017-08-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 15.5,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00712",
+    "name": "復華富時不動產",
+    "date": "2017-08-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.65,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00713",
+    "name": "元大台灣高息低波",
+    "date": "2017-09-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 59.1,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00714",
+    "name": "群益道瓊美國地產",
+    "date": "2017-10-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 22.08,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00715L",
+    "name": "期街口S&P布蘭特油正2",
+    "date": "2017-11-16",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 57.5,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00717",
+    "name": "富邦美國特別股",
+    "date": "2017-11-29",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 13.48,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00728",
+    "name": "第一金工業30",
+    "date": "2018-04-18",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 48.91,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00730",
+    "name": "富邦臺灣優質高息",
+    "date": "2018-02-08",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 25.28,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00731",
+    "name": "復華富時高息低波",
+    "date": "2018-04-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 82.5,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00733",
+    "name": "富邦臺灣中小",
+    "date": "2018-05-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 49.9,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00735",
+    "name": "國泰臺韓科技",
+    "date": "2018-06-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 78.05,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00736",
+    "name": "國泰新興市場",
+    "date": "2018-06-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 28.72,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00737",
+    "name": "國泰AI機器人",
+    "date": "2018-06-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 36.69,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00738U",
+    "name": "期元大道瓊白銀",
+    "date": "2018-06-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 33.42,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00739",
+    "name": "元大MSCI A股",
+    "date": "2018-06-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 24.94,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00752",
+    "name": "中信中國50",
+    "date": "2018-10-31",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 20.46,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00753L",
+    "name": "中信中國50正2",
+    "date": "2018-10-31",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.95,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00757",
+    "name": "統一FANG+",
+    "date": "2018-12-06",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 124.95,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00762",
+    "name": "元大全球AI",
+    "date": "2019-01-23",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 88.7,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00763U",
+    "name": "期街口道瓊銅",
+    "date": "2018-12-19",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 28.36,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00770",
+    "name": "國泰北美科技",
+    "date": "2019-01-29",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 54.45,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00771",
+    "name": "元大US高息特別股",
+    "date": "2019-05-16",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.6,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00775B",
+    "name": "台新投等債15+",
+    "date": "2019-02-15",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 31.82,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00783",
+    "name": "富邦中証500",
+    "date": "2019-03-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 24.32,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00830",
+    "name": "國泰費城半導體",
+    "date": "2019-05-03",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 63.55,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00850",
+    "name": "元大臺灣ESG永續",
+    "date": "2019-08-23",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 71.75,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00851",
+    "name": "台新全球AI",
+    "date": "2019-08-12",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 59.4,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00852L",
+    "name": "國泰美國道瓊正2",
+    "date": "2019-08-22",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 29.8,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00861",
+    "name": "元大全球未來通訊",
+    "date": "2019-11-19",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 71.2,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00865B",
+    "name": "國泰US短期公債",
+    "date": "2019-11-25",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 51.25,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00875",
+    "name": "國泰網路資安",
+    "date": "2020-03-30",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 67.05,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00876",
+    "name": "元大全球5G",
+    "date": "2020-07-07",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 66.5,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00878",
+    "name": "國泰永續高股息",
+    "date": "2020-07-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 27.5,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00881",
+    "name": "國泰台灣科技龍頭",
+    "date": "2020-12-10",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 37.53,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00882",
+    "name": "中信中國高股息",
+    "date": "2021-02-04",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 15.25,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00885",
+    "name": "富邦越南",
+    "date": "2021-04-19",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 17.01,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00891",
+    "name": "中信關鍵半導體",
+    "date": "2021-05-28",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 25.95,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00892",
+    "name": "富邦台灣半導體",
+    "date": "2021-06-10",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 27.24,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00893",
+    "name": "國泰智能電動車",
+    "date": "2021-07-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 35.58,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00894",
+    "name": "中信小資高價30",
+    "date": "2021-08-13",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 33.86,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00895",
+    "name": "富邦未來車",
+    "date": "2021-08-12",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 40.33,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00896",
+    "name": "中信綠能及電動車",
+    "date": "2021-09-16",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 21.18,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00897",
+    "name": "富邦基因免疫生技",
+    "date": "2021-10-04",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 13.71,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00898",
+    "name": "國泰基因免疫革命",
+    "date": "2021-11-22",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.57,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00899",
+    "name": "FT潔淨能源",
+    "date": "2022-01-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 20.48,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00900",
+    "name": "富邦特選高股息30",
+    "date": "2021-12-22",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 16.33,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00901",
+    "name": "永豐智能車供應鏈",
+    "date": "2021-12-15",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 27.28,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00902",
+    "name": "中信電池及儲能",
+    "date": "2022-01-25",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.36,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00903",
+    "name": "富邦元宇宙",
+    "date": "2022-01-24",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 16.69,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00904",
+    "name": "台新臺灣半導體30",
+    "date": "2022-03-07",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 29.71,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00905",
+    "name": "FT臺灣SMART",
+    "date": "2022-04-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 19.8,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00907",
+    "name": "永豐優息存股",
+    "date": "2022-05-24",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 16.05,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00908",
+    "name": "富邦入息REITs+",
+    "date": "2022-05-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.75,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00909",
+    "name": "國泰數位支付服務",
+    "date": "2022-07-13",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 28.11,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00910",
+    "name": "第一金太空衛星",
+    "date": "2022-07-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 47.98,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00911",
+    "name": "兆豐洲際半導體",
+    "date": "2022-06-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 39.86,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00912",
+    "name": "中信臺灣智慧50",
+    "date": "2022-06-29",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 25.29,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00913",
+    "name": "兆豐台灣晶圓製造",
+    "date": "2022-08-08",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 35.17,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00915",
+    "name": "凱基優選高股息30",
+    "date": "2022-08-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 27.64,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00916",
+    "name": "國泰全球品牌50",
+    "date": "2022-09-26",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 26.67,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00917",
+    "name": "中信特選金融",
+    "date": "2022-08-26",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 22.54,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00918",
+    "name": "大華優利高填息30",
+    "date": "2022-11-24",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 28.6,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00919",
+    "name": "群益台灣精選高息",
+    "date": "2022-10-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 26.49,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00920",
+    "name": "富邦ESG綠色電力",
+    "date": "2022-10-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 20.45,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00921",
+    "name": "兆豐龍頭等權重",
+    "date": "2023-01-13",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 19.82,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00922",
+    "name": "國泰台灣領袖50",
+    "date": "2023-03-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 31.25,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00923",
+    "name": "群益台ESG低碳50",
+    "date": "2023-03-08",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 30.95,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00924",
+    "name": "復華S&P500成長",
+    "date": "2023-04-26",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 29.75,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00926",
+    "name": "凱基全球菁英55",
+    "date": "2023-06-02",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 25.4,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00927",
+    "name": "群益半導體收益",
+    "date": "2023-06-06",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 26.88,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00929",
+    "name": "復華台灣科技優息",
+    "date": "2023-06-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 22.13,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00930",
+    "name": "永豐ESG低碳高息",
+    "date": "2023-07-13",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 20.14,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00932",
+    "name": "兆豐永續高息等權",
+    "date": "2023-09-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.94,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00934",
+    "name": "中信成長高股息",
+    "date": "2023-11-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 24.8,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00935",
+    "name": "野村臺灣新科技50",
+    "date": "2023-11-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 41.61,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00936",
+    "name": "台新永續高息中小",
+    "date": "2023-11-08",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 17.74,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00938",
+    "name": "凱基優選30",
+    "date": "2024-10-23",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 21.92,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00939",
+    "name": "統一台灣高息動能",
+    "date": "2024-03-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 20.36,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00940",
+    "name": "元大台灣價值高息",
+    "date": "2024-04-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.84,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00941",
+    "name": "中信上游半導體",
+    "date": "2024-03-15",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 21.3,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00943",
+    "name": "兆豐電子高息等權",
+    "date": "2024-05-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 17.54,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00944",
+    "name": "野村趨勢動能高息",
+    "date": "2024-05-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 17.97,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00945B",
+    "name": "凱基美國非投等債",
+    "date": "2024-05-02",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.56,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00946",
+    "name": "群益科技高息成長",
+    "date": "2024-05-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.14,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00947",
+    "name": "台新臺灣IC設計",
+    "date": "2024-06-12",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 25.95,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00949",
+    "name": "復華日本龍頭",
+    "date": "2024-07-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 18.95,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00951",
+    "name": "台新日本半導體",
+    "date": "2024-07-25",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.35,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00952",
+    "name": "凱基台灣AI50",
+    "date": "2024-09-05",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.93,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00953B",
+    "name": "群益優選非投等債",
+    "date": "2024-08-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.56,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00954",
+    "name": "中信日本半導體",
+    "date": "2024-08-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 13.03,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00956",
+    "name": "中信日經高股息",
+    "date": "2024-08-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 13.18,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00960",
+    "name": "野村全球航運龍頭",
+    "date": "2024-09-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 21.58,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00961",
+    "name": "FT臺灣永續高息",
+    "date": "2024-10-15",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.41,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00962",
+    "name": "台新AI優息動能",
+    "date": "2024-12-06",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.16,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00963",
+    "name": "中信全球高股息",
+    "date": "2024-11-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.11,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00964",
+    "name": "中信亞太高股息",
+    "date": "2024-11-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.85,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00965",
+    "name": "元大航太防衛科技",
+    "date": "2024-11-26",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 22.9,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00971",
+    "name": "野村美國研發龍頭",
+    "date": "2025-01-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 16.35,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00972",
+    "name": "野村日本動能高息",
+    "date": "2025-01-09",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 22.01,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009800",
+    "name": "中信NASDAQ",
+    "date": "2025-02-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.86,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009801",
+    "name": "中信美國創新科技",
+    "date": "2025-02-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.88,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009802",
+    "name": "富邦旗艦50",
+    "date": "2025-03-19",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 15.02,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009803",
+    "name": "玉山市值動能50",
+    "date": "2025-03-13",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 16.26,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009804",
+    "name": "聯邦台精彩50",
+    "date": "2025-04-16",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 17.75,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009805",
+    "name": "台新美國電力基建",
+    "date": "2025-05-13",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 13.48,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009808",
+    "name": "華南永昌優選50",
+    "date": "2025-05-16",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 24.33,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009809",
+    "name": "富邦淨零ESG50",
+    "date": "2025-10-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.75,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00980A",
+    "name": "主動野村臺灣優選",
+    "date": "2025-05-05",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 16.44,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009810",
+    "name": "玉山全球藍籌100",
+    "date": "2025-07-16",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 19.63,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009811",
+    "name": "統一美國50",
+    "date": "2025-07-29",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.22,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009812",
+    "name": "野村日本東證",
+    "date": "2025-09-18",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.26,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009813",
+    "name": "貝萊德標普卓越50",
+    "date": "2025-10-20",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.41,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009816",
+    "name": "凱基台灣TOP50",
+    "date": "2026-02-03",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.71,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009817",
+    "name": "國泰日本不動產",
+    "date": "2026-02-06",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.23,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009818",
+    "name": "華南永昌NASDAQxT",
+    "date": "2026-03-23",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 17.18,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009819",
+    "name": "中信數據及電力",
+    "date": "2026-04-23",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.55,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00981A",
+    "name": "主動統一台股增長",
+    "date": "2025-05-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 19.65,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00981T",
+    "name": "平衡凱基雙核收息",
+    "date": "2025-09-24",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.03,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009820",
+    "name": "元大納斯達克精選",
+    "date": "2026-04-23",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.76,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009821",
+    "name": "野村稀土關鍵資源",
+    "date": "2026-06-17",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.67,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009824",
+    "name": "群益美國科技巨頭",
+    "date": "2026-06-25",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.64,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009826",
+    "name": "貝萊德世界股票",
+    "date": "2026-08-03",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.57,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009827",
+    "name": "玉山未來全球算力",
+    "date": "2026-09-02",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.73,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009828",
+    "name": "中信台日韓PCB",
+    "date": "2026-09-02",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 6.26,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009829",
+    "name": "大華韓國KOSPI50",
+    "date": "2026-08-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.14,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00982A",
+    "name": "主動群益台灣強棒",
+    "date": "2025-05-22",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.93,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00982D",
+    "name": "主動富邦動態入息",
+    "date": "2025-10-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.67,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00982T",
+    "name": "平衡兆豐台美動能",
+    "date": "2025-12-26",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.46,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009830",
+    "name": "中信金屬及礦業",
+    "date": "2026-12-10",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.42,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009831",
+    "name": "FT核心AI電力算力",
+    "date": "2026-10-29",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.22,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009832",
+    "name": "兆豐美國黃金",
+    "date": "2026-10-29",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.32,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009833",
+    "name": "野村韓國科技30",
+    "date": "2026-11-19",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.05,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009834",
+    "name": "貝萊德世界黃金",
+    "date": "2026-12-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.98,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009835",
+    "name": "貝萊德世界礦業",
+    "date": "2026-12-01",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.75,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00983A",
+    "name": "主動中信ARK創新",
+    "date": "2025-06-18",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.51,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00983D",
+    "name": "主動富邦複合收益",
+    "date": "2025-10-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.95,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00984A",
+    "name": "主動安聯台灣高息",
+    "date": "2025-07-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.46,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00984D",
+    "name": "主動聯博全球非投",
+    "date": "2026-02-04",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 9.51,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00985A",
+    "name": "主動野村台灣50",
+    "date": "2025-07-21",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 15.89,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00985B",
+    "name": "群益ESG投等債0-5",
+    "date": "2025-09-11",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 10.41,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00986A",
+    "name": "主動台新龍頭成長",
+    "date": "2025-08-27",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.09,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00987A",
+    "name": "主動台新優勢成長",
+    "date": "2025-12-30",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.0,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00988A",
+    "name": "主動統一全球創新",
+    "date": "2025-11-05",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 12.02,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00989A",
+    "name": "主動摩根美國科技",
+    "date": "2025-10-22",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 14.74,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00990A",
+    "name": "主動元大AI新經濟",
+    "date": "2025-12-22",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.97,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00991A",
+    "name": "主動復華未來50",
+    "date": "2025-12-18",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.09,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00991B",
+    "name": "貝萊德A級公司債",
+    "date": "2026-08-03",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 15.32,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00992A",
+    "name": "主動群益科技創新",
+    "date": "2025-12-30",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.44,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00993A",
+    "name": "主動安聯台灣",
+    "date": "2026-02-03",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.73,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00994A",
+    "name": "主動第一金台股優",
+    "date": "2026-01-07",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.07,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00995A",
+    "name": "主動中信台灣卓越",
+    "date": "2026-01-22",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 11.25,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00996A",
+    "name": "主動兆豐台灣豐收",
+    "date": "2026-03-25",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.69,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00997A",
+    "name": "主動群益美國增長",
+    "date": "2026-04-14",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 8.51,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00999A",
+    "name": "主動野村臺灣高息",
+    "date": "2026-05-05",
+    "market": "上市",
+    "source": "TWSE ISIN",
+    "price": 7.96,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00411A",
+    "name": "主動統一前沿科技",
+    "date": "2026-08-26",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 8.57,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "006201",
+    "name": "元大富櫃50",
+    "date": "2011-01-27",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 29.4,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00679B",
+    "name": "元大美債20年",
+    "date": "2017-01-17",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 26.79,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00687B",
+    "name": "國泰20年美債",
+    "date": "2017-04-13",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 28.15,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00687C",
+    "name": "國泰20年美債+櫃U",
+    "date": "2025-01-10",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.17,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00694B",
+    "name": "富邦美債1-3年",
+    "date": "2017-06-08",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 43.31,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00695B",
+    "name": "富邦美債7-10年",
+    "date": "2017-06-08",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 35.82,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00696B",
+    "name": "富邦美債20年",
+    "date": "2017-06-08",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 29.18,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00697B",
+    "name": "元大美債7-10",
+    "date": "2017-06-23",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 36.43,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00719B",
+    "name": "元大美債1-3",
+    "date": "2018-02-01",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 32.27,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00720B",
+    "name": "元大投資級公司債",
+    "date": "2018-02-01",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 32.56,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00722B",
+    "name": "群益投資級電信債",
+    "date": "2017-12-15",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 34.5,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00723B",
+    "name": "群益投資級科技債",
+    "date": "2017-12-15",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 29.09,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00724B",
+    "name": "群益投資級金融債",
+    "date": "2017-12-15",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 33.37,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00725B",
+    "name": "國泰投資級公司債",
+    "date": "2018-02-07",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 34.46,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00726B",
+    "name": "國泰新興投等債",
+    "date": "2018-02-07",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 32.32,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00727B",
+    "name": "國泰優選非投等債",
+    "date": "2018-02-07",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 39.62,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00734B",
+    "name": "台新JPM新興債",
+    "date": "2018-05-24",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 15.45,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00740B",
+    "name": "富邦全球投等債",
+    "date": "2018-06-08",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 37.72,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00741B",
+    "name": "富邦全球非投等債",
+    "date": "2018-06-08",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 37.36,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00746B",
+    "name": "富邦A級公司債",
+    "date": "2018-08-15",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 35.34,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00749B",
+    "name": "凱基新興債10+",
+    "date": "2018-09-20",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 30.79,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00750B",
+    "name": "凱基科技債10+",
+    "date": "2018-09-20",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 31.7,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00751B",
+    "name": "元大AAA至A公司債",
+    "date": "2018-10-03",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 31.27,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00754B",
+    "name": "群益AAA-AA公司債",
+    "date": "2018-10-22",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 32.27,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00755B",
+    "name": "群益投資級公用債",
+    "date": "2018-10-22",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 32.51,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00756B",
+    "name": "群益投等新興公債",
+    "date": "2018-10-22",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 29.73,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00758B",
+    "name": "復華能源債",
+    "date": "2018-11-14",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 51.5,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00759B",
+    "name": "復華製藥債",
+    "date": "2018-11-14",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 54.55,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00760B",
+    "name": "復華新興企業債",
+    "date": "2018-11-14",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 52.0,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00761B",
+    "name": "國泰A級公司債",
+    "date": "2018-11-30",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 34.0,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00764B",
+    "name": "群益25年美債",
+    "date": "2018-12-24",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 28.09,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00768B",
+    "name": "復華20年美債",
+    "date": "2019-01-28",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 49.58,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00772B",
+    "name": "中信高評級公司債",
+    "date": "2019-01-29",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 33.42,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00773B",
+    "name": "中信優先金融債",
+    "date": "2019-01-29",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 35.51,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00777B",
+    "name": "凱基AAA至A公司債",
+    "date": "2019-02-14",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 32.18,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00778B",
+    "name": "凱基金融債20+",
+    "date": "2019-02-14",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 33.89,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00779B",
+    "name": "凱基美債25+",
+    "date": "2019-02-14",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 28.33,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00780B",
+    "name": "國泰A級金融債",
+    "date": "2019-03-07",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 37.2,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00781B",
+    "name": "國泰A級科技債",
+    "date": "2019-03-07",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 27.6,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00782B",
+    "name": "國泰A級公用債",
+    "date": "2019-03-07",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 30.13,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00785B",
+    "name": "富邦金融投等債",
+    "date": "2019-03-27",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 34.68,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00786B",
+    "name": "元大10年IG銀行債",
+    "date": "2019-04-02",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 32.41,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00787B",
+    "name": "元大10年IG醫療債",
+    "date": "2019-04-02",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 32.78,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00788B",
+    "name": "元大10年IG電能債",
+    "date": "2019-04-02",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 30.06,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00789B",
+    "name": "復華公司債A3",
+    "date": "2019-03-20",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 47.33,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00791B",
+    "name": "復華信用債1-5",
+    "date": "2019-03-20",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 58.35,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00792B",
+    "name": "群益A級公司債",
+    "date": "2019-04-03",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 31.7,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00795B",
+    "name": "中信美國公債20年",
+    "date": "2019-04-11",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 26.93,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00799B",
+    "name": "國泰A級醫療債",
+    "date": "2019-05-03",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 29.44,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00834B",
+    "name": "第一金金融債10+",
+    "date": "2019-05-09",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 33.84,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00836B",
+    "name": "永豐10年A公司債",
+    "date": "2019-05-22",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 28.62,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00838B",
+    "name": "永豐7-10年中國債",
+    "date": "2019-06-13",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00840B",
+    "name": "凱基IG精選15+",
+    "date": "2019-06-10",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 29.59,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00841B",
+    "name": "凱基AAA-AA公司債",
+    "date": "2019-06-10",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 28.1,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00842B",
+    "name": "台新美元銀行債",
+    "date": "2019-06-14",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 29.5,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00844B",
+    "name": "台新15年IG金融債",
+    "date": "2019-07-18",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 30.84,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00845B",
+    "name": "富邦新興投等債",
+    "date": "2019-07-16",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 32.9,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00846B",
+    "name": "富邦歐洲銀行債",
+    "date": "2019-07-16",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 35.67,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00848B",
+    "name": "中信新興亞洲債",
+    "date": "2019-07-30",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 33.51,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00849B",
+    "name": "中信EM主權債0-5",
+    "date": "2019-07-30",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 38.69,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00853B",
+    "name": "統一美債10年Aa-A",
+    "date": "2019-09-04",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 27.55,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00856B",
+    "name": "永豐1-3年美公債",
+    "date": "2019-09-30",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 39.06,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00857B",
+    "name": "永豐20年美公債",
+    "date": "2019-09-30",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 23.4,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00858",
+    "name": "永豐美國500大",
+    "date": "2019-09-30",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 33.87,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00859B",
+    "name": "群益0-1年美債",
+    "date": "2019-10-18",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 42.61,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00860B",
+    "name": "群益1-5Y投資級債",
+    "date": "2019-10-18",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 39.15,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00862B",
+    "name": "中信投資級公司債",
+    "date": "2019-10-18",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 31.18,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00863B",
+    "name": "中信全球電信債",
+    "date": "2019-10-18",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 31.32,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00864B",
+    "name": "中信美國公債0-1",
+    "date": "2019-10-18",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 47.87,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00867B",
+    "name": "台新A-BBB電信債",
+    "date": "2019-11-15",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 29.83,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00870B",
+    "name": "元大15年EM主權債",
+    "date": "2020-01-09",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 27.27,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00877",
+    "name": "復華中國5G",
+    "date": "2020-07-22",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 23.15,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00884B",
+    "name": "中信低碳新興債",
+    "date": "2021-02-04",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 28.51,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00886",
+    "name": "永豐美國科技",
+    "date": "2021-03-31",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 45.77,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00887",
+    "name": "永豐中國科技50大",
+    "date": "2021-03-31",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 12.82,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00888",
+    "name": "永豐台灣ESG",
+    "date": "2021-03-31",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 24.93,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00890B",
+    "name": "凱基ESG BBB 債 15+",
+    "date": "2021-05-10",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 31.44,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00928",
+    "name": "中信上櫃ESG 30",
+    "date": "2023-05-24",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 21.56,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00931B",
+    "name": "統一美債20年",
+    "date": "2023-08-07",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 13.56,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00933B",
+    "name": "國泰10Y+金融債",
+    "date": "2023-10-19",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 15.87,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00937B",
+    "name": "群益ESG投等債20+",
+    "date": "2023-12-05",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 14.46,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00942B",
+    "name": "台新美A公司債20+",
+    "date": "2024-04-18",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 14.17,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00948B",
+    "name": "中信優息投資級債",
+    "date": "2024-06-12",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.33,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00950B",
+    "name": "凱基A級公司債",
+    "date": "2024-07-09",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 14.01,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00955",
+    "name": "中信日本商社",
+    "date": "2024-08-20",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 15.6,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00957B",
+    "name": "兆豐US優選投等債",
+    "date": "2024-09-10",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 13.24,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00958B",
+    "name": "永豐ESG銀行債15+",
+    "date": "2024-09-18",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.15,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00959B",
+    "name": "大華投等美債15Y+",
+    "date": "2024-08-28",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.12,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00966B",
+    "name": "統一ESG投等債15+",
+    "date": "2024-12-16",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 13.68,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00967B",
+    "name": "元大優息美債",
+    "date": "2024-12-09",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.2,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00968B",
+    "name": "元大優息投等債",
+    "date": "2024-12-09",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.17,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00969B",
+    "name": "元大零息超長美債",
+    "date": "2024-12-09",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 8.47,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00970B",
+    "name": "台新BBB投等債20+",
+    "date": "2024-12-17",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.16,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009806",
+    "name": "台新標普500",
+    "date": "2025-05-28",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 12.57,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009807",
+    "name": "台新標普科技精選",
+    "date": "2025-05-28",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 13.82,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00980B",
+    "name": "台新特選IG債10+",
+    "date": "2025-01-22",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.28,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00980D",
+    "name": "主動聯博投等入息",
+    "date": "2025-08-04",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 19.63,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00980T",
+    "name": "平衡凱基美國TOP",
+    "date": "2025-08-15",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 11.02,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009814",
+    "name": "富邦標普500",
+    "date": "2025-12-19",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 10.79,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009815",
+    "name": "大華美國MAG7+",
+    "date": "2026-01-26",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 10.13,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00981B",
+    "name": "第一金優選非投債",
+    "date": "2025-03-10",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 8.92,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00981D",
+    "name": "主動中信非投等債",
+    "date": "2025-09-16",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 10.11,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009822",
+    "name": "華南永昌未來金融",
+    "date": "2026-06-03",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 7.81,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009823",
+    "name": "群益S&P500",
+    "date": "2026-06-25",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.92,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "009825",
+    "name": "聯邦美國金融創新",
+    "date": "2026-07-17",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 8.65,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00982B",
+    "name": "FT投資級債20+",
+    "date": "2025-04-28",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.58,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00983B",
+    "name": "大華優利美公債20",
+    "date": "2025-05-13",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 15.7,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00984B",
+    "name": "大華優利美A債15",
+    "date": "2025-05-13",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 16.1,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00985D",
+    "name": "主動貝萊德優投等",
+    "date": "2026-03-30",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 10.04,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00986B",
+    "name": "FT金融債10+",
+    "date": "2025-11-12",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.76,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00986D",
+    "name": "主動復華金融債息",
+    "date": "2026-04-15",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 14.38,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00987B",
+    "name": "野村10+澳洲公債",
+    "date": "2026-01-22",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 15.55,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00987D",
+    "name": "主動統一美債量化",
+    "date": "2026-08-26",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 10.12,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00988B",
+    "name": "玉山嚴選非投債",
+    "date": "2026-03-25",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 18.73,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00989B",
+    "name": "台新美國非投等債",
+    "date": "2026-03-31",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.83,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00990B",
+    "name": "國泰收益非投等債",
+    "date": "2026-07-09",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.82,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00992B",
+    "name": "街口優息非投債",
+    "date": "2026-10-08",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 9.94,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00993B",
+    "name": "匯理A級公司債",
+    "date": "2026-12-15",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "asOf": "2026-12-12"
+  },
+  {
+    "code": "00998A",
+    "name": "主動復華金融股息",
+    "date": "2026-04-15",
+    "market": "上櫃",
+    "source": "TWSE ISIN",
+    "price": 15.7,
+    "priceFetchedAt": "2026-12-12",
+    "asOf": "2026-12-12"
+  }
+]
