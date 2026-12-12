@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'scripts/update.py'
+      - 'scripts/stocks.py'
       - '.github/workflows/update-etf.yml'
   workflow_dispatch:
   schedule:
@@ -21,10 +22,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/update.py
+      - run: python scripts/stocks.py
+        continue-on-error: true
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data.json
+          if [ -f stocks.json ]; then git add stocks.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh official ETF data"
             git push
