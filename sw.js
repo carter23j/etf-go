@@ -1,0 +1,4 @@
+const CACHE='etf-go-offline-v1';
+self.addEventListener('install',e=>{self.skipWaiting()});
+self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
+self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==self.location.origin||!u.pathname.startsWith(new URL(self.registration.scope).pathname))return;if(r.mode!=='navigate'&&!/\.(json|html)$/.test(u.pathname))return;e.respondWith((async()=>{const c=await caches.open(CACHE);try{const res=await fetch(r,{cache:'no-store'});if(res.ok)await c.put(r,res.clone());return res}catch(err){return await c.match(r)||Response.error()}})())});
