@@ -18,6 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -36,7 +39,13 @@ jobs:
           if [ -f stocks.json ]; then git add stocks.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh independently validated market data"
-            git push
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then exit 0; fi
+              git fetch origin main
+              git rebase origin/main || { git rebase --abort; exit 1; }
+              sleep "$attempt"
+            done
+            exit 1
           fi
       - name: Report module failures
         if: steps.etf.outcome == 'failure' || steps.stocks.outcome == 'failure'
