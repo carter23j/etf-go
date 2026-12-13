@@ -26,13 +26,13 @@ for market,company,quote in [
         prices={str(pick(r,'Code','SecuritiesCompanyCode','證券代號','SecuritiesCode','股票代號','公司代號')).strip():number(pick(r,'ClosingPrice','Close','收盤價','Closing','收盤')) for r in quotes}
         found=[]
         for r in companies:
-            code=str(pick(r,'公司代號','公司代號 ')).strip()
+            code=str(pick(r,'公司代號','SecuritiesCompanyCode','Code')).strip()
             price=prices.get(code)
-            shares=number(pick(r,'已發行普通股數或TDR原股發行股數','已發行普通股數','普通股發行股數','已發行普通股數或TDR原股發行股數(股)','已發行普通股數(股)','已發行普通股數或TDR原股發行股數（股）'))
+            shares=number(pick(r,'IssueShares','已發行普通股數或TDR原股發行股數','已發行普通股數','普通股發行股數','已發行普通股數或TDR原股發行股數(股)','已發行普通股數(股)','已發行普通股數或TDR原股發行股數（股）'))
             if not shares:
                 shares=next((number(v) for k,v in r.items() if '普通股' in k and '股數' in k and number(v)),None)
             if len(code)==4 and code.isdigit():
-                found.append(dict(code=code,name=pick(r,'公司簡稱','公司名稱'),market=market,price=price,cap=round(price*shares) if price and shares else None))
+                found.append(dict(code=code,name=pick(r,'公司簡稱','公司名稱','CompanyAbbreviation','CompanyName'),market=market,price=price,cap=round(price*shares) if price and shares else None))
         print(market, 'company keys',list(companies[0]),'quote keys',list(quotes[0]),'matched',len(found))
         if len(found)<100: raise RuntimeError(f'Incomplete {market} coverage: {len(found)}')
         if sum(x['price'] is not None for x in found)<100: raise RuntimeError('Insufficient quotes')
