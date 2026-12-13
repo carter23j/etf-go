@@ -1,0 +1,42 @@
+name: Verify live website
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verify-live.yml'
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify public website and API
+        run: |
+          python - <<'PY'
+          import urllib.request,json,re
+          base='https://carter23j.github.io/etf-go/'
+          errors=[]
+          def check(label,url,headers={},validate=lambda x:True):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=30) as r:
+                      body=r.read()
+                      assert r.status==200 and validate(body), 'unexpected content'
+                      print(label,r.status,len(body),'bytes')
+              except Exception as e:
+                  errors.append(label+': '+str(e))
+                  print(errors[-1])
+          for p in ['','stocks.html','datasets.html','market-data.js','sw.js']:
+              check(p or 'home',base+p)
+          check('ETF JSON',base+'data.json',validate=lambda b:len(json.loads(b))>=300)
+          check('Stock JSON',base+'stocks.json',validate=lambda b:len(json.loads(b)['stocks'])>=1800)
+          js=open('market-data.js').read()
+          key=re.search(r'apikey:\s*["\x27]([^"\x27]+)',js).group(1)
+          api='https://uzstdkuzivikwpjqnuto.supabase.co/rest/v1/market_dataset_rows'
+          for kind in ['ownership','daily_twse','revenue_twse','emerging']:
+              check(kind,api+'?dataset=eq.'+kind+'&select=row_key&limit=1',{'apikey':key},lambda b:len(json.loads(b))==1)
+          if errors: raise SystemExit('\n'.join(errors))
+          PY
