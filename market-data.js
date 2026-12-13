@@ -9,3 +9,18 @@ if(c&&(!Array.isArray(gr)||(c.date>=gd&&c.rows.length>=gr.length))){return kind=
 if(Array.isArray(gr)&&gr.length)return {data:g,source:'GitHub'};
 throw Error('No validated market snapshot');
 };
+/* Read-only queries for verified official datasets. */
+window.marketDataset=async function(dataset,code=''){
+const endpoint='https://uzstdkuzivikwpjqnuto.supabase.co/rest/v1/market_dataset_rows';
+const headers={apikey:"sb_publishable_I9QzuplsLBXM30CLv8VhfQ_rJM-Zdel"};
+if(!['emerging','daily_twse','daily_tpex','revenue_twse','ownership'].includes(dataset))throw Error('Unsupported dataset');
+if(code&&!/^[0-9A-Z]{4,10}$/.test(code))throw Error('Invalid code');
+async function get(params){const r=await fetch(endpoint+'?'+new URLSearchParams(params),{headers,cache:'no-store',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
+const filter={dataset:'eq.'+dataset};
+if(code)filter.row_key=dataset==='ownership'?'like.'+code+':*':'eq.'+code;
+const dates=await get({...filter,select:'observed_on',order:'observed_on.desc',limit:1});
+if(!dates.length)return {date:null,rows:[]};
+const date=dates[0].observed_on,rows=[];
+for(let offset=0;offset<10000;offset+=500){const a=await get({...filter,observed_on:'eq.'+date,select:'row_key,payload',order:'row_key.asc',limit:500,offset});rows.push(...a);if(a.length<500)break}
+return {date,rows};
+};
