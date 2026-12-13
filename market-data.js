@@ -1,0 +1,11 @@
+/* Public read-only market snapshots; GitHub is the independent fallback. */
+window.marketData=async function(kind){
+const base='https://uzstdkuzivikwpjqnuto.supabase.co/rest/v1/market_snapshots',headers={apikey:"sb_publishable_I9QzuplsLBXM30CLv8VhfQ_rJM-Zdel"};
+async function get(params){const r=await fetch(base+'?'+params,{headers,cache:'no-store',signal:AbortSignal.timeout(8000)});if(!r.ok)throw Error('database HTTP '+r.status);return r.json()}
+const fallback=fetch(kind==='etf'?'./data.json':'./stocks.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('snapshot HTTP '+r.status);return r.json()}).catch(()=>null);
+const cloud=(async()=>{const latest=await get('select=observed_on&kind=eq.'+kind+'&order=observed_on.desc&limit=1');if(!latest.length)throw Error('empty database');const date=latest[0].observed_on;const rows=[];for(let offset=0;offset<10000;offset+=500){const page=await get('select=payload&kind=eq.'+kind+'&observed_on=eq.'+date+'&order=market.asc,code.asc&limit=500&offset='+offset);rows.push(...page.map(x=>x.payload));if(page.length<500)break}if(rows.length<(kind==='etf'?300:1800))throw Error('incomplete database');if(kind==='stock')rows.sort((a,b)=>(a.rank??Infinity)-(b.rank??Infinity));return {date,rows}})().catch(()=>null);
+const [g,c]=await Promise.all([fallback,cloud]);const gr=kind==='etf'?g:g?.stocks;const gd=kind==='etf'?(gr||[]).reduce((m,x)=>x.asOf>m?x.asOf:m,''):g?.fetchedAt||'';
+if(c&&(!Array.isArray(gr)||(c.date>=gd&&c.rows.length>=gr.length))){return kind==='etf'?{data:c.rows,source:'Supabase'}:{data:{stocks:c.rows,fetchedAt:c.date},source:'Supabase'}}
+if(Array.isArray(gr)&&gr.length)return {data:g,source:'GitHub'};
+throw Error('No validated market snapshot');
+};
