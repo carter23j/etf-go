@@ -21,6 +21,6 @@ if(code)filter.row_key=dataset==='ownership'?'like.'+code+':*':'eq.'+code;
 const dates=await get({...filter,select:'observed_on',order:'observed_on.desc',limit:1});
 if(!dates.length)return {date:null,rows:[]};
 const date=dates[0].observed_on,rows=[];
-for(let offset=0;offset<10000;offset+=500){const a=await get({...filter,observed_on:'eq.'+date,select:'row_key,payload',order:'row_key.asc',limit:500,offset});rows.push(...a);if(a.length<500)break}
+for(let offset=0;offset<200000;offset+=1000){const a=await get({...filter,observed_on:'eq.'+date,select:'row_key,payload',order:'row_key.asc',limit:1000,offset});rows.push(...a);if(a.length<1000)break}
 return {date,rows};
 };
