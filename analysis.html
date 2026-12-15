@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台股戰情室｜自選分析</title><link rel="apple-touch-icon" href="./icon-180.png?v=2"><link rel="manifest" href="./manifest.webmanifest?v=2"><meta name="theme-color" content="#007799"><style>body{font:15px system-ui;background:#f3f6f8;color:#18313d;margin:0}main{max-width:900px;margin:auto;padding:16px}h1{color:#007799;font-size:24px}a{color:#007799}input{width:100%;padding:13px;border:1px solid #dce5e9;border-radius:12px;box-sizing:border-box}button{cursor:pointer;border:1px solid #dce5e9;background:#fff;border-radius:12px;padding:10px 14px;font:inherit}.card{background:#fff;border:1px solid #dce5e9;border-radius:15px;padding:14px;margin:10px 0}.code{font-size:20px;color:#007799;font-weight:800}.line{display:flex;justify-content:space-between;margin:8px 0;gap:8px}small{color:#637783}.tag{background:#e4f5f4;color:#176b68;padding:3px 7px;border-radius:6px;font-size:12px}.notice{background:#fff8e5;padding:12px;border-radius:12px;color:#735b24}.add{background:#007799;color:#fff;border:0}.rm{color:#b00020}</style><main>
+<a href="./">← 回首頁</a><h1>⭐ 自選分析（個股・ETF・債券ETF）</h1>
+<p class="notice">最低買入價為估計低接區（近20日低點與20日均線取低 ×0.99），非保證、非投資建議。Beta 以近3月日報酬對加權指數計算。估值來源：證交所／櫃買 OpenAPI。</p>
+<input id="q" placeholder="搜尋代號或名稱加入自選（例 2330、台積電、00679B）">
+<div id="results"></div><h2>我的自選 <span id="cnt"></span></h2><div id="watch"></div>
+</main><script>
+const esc=s=>String(s??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let all=[],A={valuation:{},tech:{},taiex:{}},watch=new Set(JSON.parse(localStorage.getItem('watchAll')||'[]'));
+try{JSON.parse(localStorage.getItem('etfwatch')||'[]').forEach(c=>watch.add(c))}catch(e){}
+const save=()=>{localStorage.setItem('watchAll',JSON.stringify([...watch]));localStorage.setItem('etfwatch',JSON.stringify([...watch].filter(c=>all.find(x=>x.code===c&&x.kind==='ETF'))))};
+function card(x,inWatch){const v=A.valuation[x.code]||{},t=A.tech[x.code];
+ const dps=v.dps?Number(v.dps).toFixed(2):(v.yield&&x.price?(x.price*v.yield/100).toFixed(2)+'（推算）':null);
+ return `<article class="card"><span class="code">${esc(x.code)}</span> <b>${esc(x.name)}</b> <span class="tag">${esc(x.kind)}</span> <span class="tag">${esc(x.market)}</span>
+ <button style="float:right" class="${inWatch?'rm':'add'}" onclick="toggle('${esc(x.code)}')">${inWatch?'移出':'＋加入'}</button>
+ <div class="line"><small>市價</small><b>${esc(x.price)}</b></div>
+ <div class="line"><small>本益比 PE</small><b>${esc(v.pe)}</b></div>
+ <div class="line"><small>股價淨值比 P/B</small><b>${esc(v.pb)}</b></div>
+ <div class="line"><small>殖利率</small><b>${v.yield?esc(v.yield)+'%':esc(x.yield12)}</b></div>
+ <div class="line"><small>股息（每股）</small><b>${esc(dps||x.yearDividend)}</b></div>
+ ${t?`<div class="line"><small>估計最低買入價</small><b>${t.lowBuy}</b></div>
+ <div class="line"><small>支撐線（20日／近3月低）</small><b>${t.support1} / ${t.support2}</b></div>
+ <div class="line"><small>壓力線（20日／近3月高）</small><b>${t.resistance1} / ${t.resistance2}</b></div>
+ <div class="line"><small>MA20 / MA60</small><b>${t.ma20} / ${esc(t.ma60)}</b></div>
+ <div class="line"><small>Beta（啤打，對加權指數）</small><b>${esc(t.beta)}</b></div>`
+ :`<div class="line"><small>支撐／壓力／Beta</small><b id="tech-${esc(x.code)}">${x.market==='上櫃'?'未查證（上櫃歷史未預載）':'載入中…'}</b></div>`}
+ </article>`}
+function render(){document.querySelector('#cnt').textContent='· '+watch.size+' 檔';
+ const w=all.filter(x=>watch.has(x.code));
+ document.querySelector('#watch').innerHTML=w.length?w.map(x=>card(x,true)).join(''):'<p class="notice">尚未加入，搜尋後按＋加入。</p>';
+ w.filter(x=>!A.tech[x.code]&&x.market!=='上櫃').forEach(loadTech);}
+function toggle(c){watch.has(c)?watch.delete(c):watch.add(c);save();render();search()}
+async function loadTech(x){try{let rows=[];
+ for(const ym of ['20261001','20261101','20261201']){const r=await fetch(`https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=${ym}&stockNo=${x.code}`);const d=await r.json();
+  (d.data||[]).forEach(r=>rows.push([r[0],+r[4].replace(/,/g,''),+r[5].replace(/,/g,''),+r[6].replace(/,/g,'')]));}
+ if(rows.length<25)throw 0;const cl=rows.map(r=>r[3]),ma20=cl.slice(-20).reduce((a,b)=>a+b)/20;
+ const pairs=rows.filter(r=>A.taiex[r[0]]).map(r=>[r[3],A.taiex[r[0]]]);
+ let beta=null;if(pairs.length>30){const sr=[],mr=[];for(let i=1;i<pairs.length;i++){sr.push(pairs[i][0]/pairs[i-1][0]-1);mr.push(pairs[i][1]/pairs[i-1][1]-1)}
+  const mm=mr.reduce((a,b)=>a+b)/mr.length,ms=sr.reduce((a,b)=>a+b)/sr.length;
+  beta=(sr.reduce((a,s,i)=>a+(s-ms)*(mr[i]-mm),0)/mr.reduce((a,m)=>a+(m-mm)**2,0)).toFixed(2)}
+ A.tech[x.code]={lowBuy:(Math.min(Math.min(...rows.slice(-20).map(r=>r[2])),ma20)*0.99).toFixed(2),
+  support1:Math.min(...rows.slice(-20).map(r=>r[2])),support2:Math.min(...rows.slice(-60).map(r=>r[2])),
+  resistance1:Math.max(...rows.slice(-20).map(r=>r[1])),resistance2:Math.max(...rows.slice(-60).map(r=>r[1])),
+  ma20:ma20.toFixed(2),ma60:cl.length>=60?(cl.slice(-60).reduce((a,b)=>a+b)/60).toFixed(2):null,beta};render();
+ }catch(e){const el=document.getElementById('tech-'+x.code);if(el)el.textContent='未查證'}}
+function search(){const q=document.querySelector('#q').value.trim().toLowerCase();
+ document.querySelector('#results').innerHTML=q?all.filter(x=>(x.code+x.name).toLowerCase().includes(q)).slice(0,30).map(x=>card(x,watch.has(x.code))).join('')||'<p class="notice">找不到</p>':''}
+document.querySelector('#q').oninput=search;
+Promise.all([fetch('./stocks.json').then(r=>r.json()),fetch('./data.json').then(r=>r.json()),fetch('./analysis.json').then(r=>r.json())]).then(([s,e,a])=>{A=a;
+ all=s.stocks.map(x=>({...x,kind:'個股'})).concat(e.map(x=>({...x,kind:(x.code.endsWith('B')||/債/.test(x.name))?'債券ETF':'ETF'})));
+ render()}).catch(()=>document.querySelector('#watch').innerHTML='<p class="notice">資料載入失敗，請重新整理。</p>');
+</script><script src="./pwa-update.js"></script></html>
