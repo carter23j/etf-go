@@ -6,8 +6,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.31,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "梁恩溢",
     "type": "主動式ETF",
@@ -34,10 +34,6 @@
     "distribution": "月配",
     "nav": 10.32,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 10.58
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.15
@@ -133,8 +129,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.85,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "摩根證券投資信託股份有限公司",
     "manager": "沈馨",
     "type": "主動式ETF",
@@ -161,10 +157,6 @@
     "distribution": "月分配（每月月底之倒數第三個營業日為收益評價日，並於收益評價日後45個營業日內（含）分配收益予受益人。本基金每受益權單位可分配之收益，係指以本基金除息交易日前(不含當日)受益權單位投資所得之現金股利、利息收入、子基金之收益分配、運用掩護性買權策略之已到期/已執行之賣出選擇權所收取之權利金及收益平準金扣除本基金應負擔之費用。經理公司得依可分配收益之情況自行決定每月分配之金額或不分配。）",
     "nav": 10.8,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 10.69
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.02
@@ -260,8 +252,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.99,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "安聯證券投資信託股份有限公司",
     "manager": "洪華珍",
     "type": "主動式ETF",
@@ -270,10 +262,6 @@
     "distribution": "年度配息",
     "nav": 8.99,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.13
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.13
@@ -364,8 +352,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.36,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一證券投資信託股份有限公司",
     "manager": "張哲瑋",
     "index": "臺灣證券交易所發行量加權股價報酬指數",
@@ -375,10 +363,6 @@
     "distribution": "季配息",
     "nav": 7.36,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.55
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.9
@@ -474,8 +458,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.34,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "聯博證券投資信託股份有限公司",
     "manager": "黃靜怡",
     "type": "台股ETF",
@@ -494,10 +478,6 @@
     "distribution": "季配息",
     "nav": 7.36,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.41
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.68
@@ -595,8 +575,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 5.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "高日告欣",
     "type": "主動式ETF",
@@ -605,10 +585,6 @@
     "distribution": "本基金成立日起滿六十日(含)後，經理公司應於收益評價日（即每年二月、五月、八月、十一月最後一個交易日)之本基金淨資產價值進行收益分配之評價。",
     "nav": 5.95,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.15
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.5
@@ -704,8 +680,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.02,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "張書廷",
     "type": "主動式ETF",
@@ -732,10 +708,6 @@
     "distribution": "月配息",
     "nav": 6,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.31
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.67
@@ -831,8 +803,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.62,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基證券投資信託股份有限公司",
     "manager": "趙偉志",
     "type": "主動式ETF",
@@ -841,10 +813,6 @@
     "distribution": "不分配收益",
     "nav": 6.6,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.84
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.23
@@ -939,8 +907,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.82,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "第一金證券投資信託股份有限公司",
     "manager": "張正中",
     "type": "主動式ETF",
@@ -955,10 +923,6 @@
     "distribution": "季分配",
     "nav": 6.83,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.21
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.55
@@ -1056,8 +1020,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.29,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "胡家菱",
     "type": "主動式ETF",
@@ -1066,46 +1030,6 @@
     "distribution": "年配",
     "nav": 7.31,
     "navHistory": [
-      {
-        "日期": "2026/11/12",
-        "淨值": 7.66
-      },
-      {
-        "日期": "2026/11/13",
-        "淨值": 7.57
-      },
-      {
-        "日期": "2026/11/16",
-        "淨值": 7.15
-      },
-      {
-        "日期": "2026/11/17",
-        "淨值": 6.95
-      },
-      {
-        "日期": "2026/11/18",
-        "淨值": 7.06
-      },
-      {
-        "日期": "2026/11/19",
-        "淨值": 6.86
-      },
-      {
-        "日期": "2026/11/20",
-        "淨值": 6.36
-      },
-      {
-        "日期": "2026/11/23",
-        "淨值": 6.64
-      },
-      {
-        "日期": "2026/11/24",
-        "淨值": 6.53
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.44
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.44
@@ -1197,8 +1121,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.2,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐證券投資信託股份有限公司",
     "manager": "周力行",
     "type": "主動式ETF",
@@ -1207,14 +1131,6 @@
     "distribution": "半年配",
     "nav": 9.16,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 9.09
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.71
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.19
@@ -1310,8 +1226,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.77,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "安聯證券投資信託股份有限公司",
     "manager": "蕭惠中",
     "type": "主動式ETF",
@@ -1320,10 +1236,6 @@
     "distribution": "無配息",
     "nav": 6.66,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.53
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.77
@@ -1414,8 +1326,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.35,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "玉山證券投資信託股份有限公司",
     "manager": "郭明玉",
     "type": "主動式ETF",
@@ -1424,10 +1336,6 @@
     "distribution": "季配",
     "nav": 8.38,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.59
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.1
@@ -1523,8 +1431,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.29,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "許育誌",
     "type": "主動式ETF",
@@ -1533,10 +1441,6 @@
     "distribution": "季配息",
     "nav": 6.28,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.4
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.79
@@ -1632,8 +1536,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.09,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "沈建宏",
     "type": "主動式ETF",
@@ -1642,10 +1546,6 @@
     "distribution": "本基金成立日起屆滿一百八十日（含）後，經理公司應按每年二、五、八及十一月最後一個日曆日為收益評價日，依本基金淨資產價值進行收益分配之評價，據以作為收益分配期前公告之依據。",
     "nav": 7.07,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.26
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.71
@@ -1741,8 +1641,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.45,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "戎宜蘋",
     "type": "台股ETF",
@@ -1751,10 +1651,6 @@
     "distribution": "不分配",
     "nav": 7.43,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.05
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.55
@@ -1850,8 +1746,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.14,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "施羅德證券投資信託股份有限公司",
     "manager": "游信凱",
     "type": "主動式ETF",
@@ -1955,8 +1851,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.58,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "王柏強",
     "type": "主動式ETF",
@@ -1965,10 +1861,6 @@
     "distribution": "半年配",
     "nav": 9.38,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 9.19
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.54
@@ -2060,8 +1952,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.97,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "摩根證券投資信託股份有限公司",
     "manager": "吳昱聰",
     "type": "主動式ETF",
@@ -2129,8 +2021,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.94,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "基金經理人",
     "manager": "吳昱聰",
     "type": "發行公司",
@@ -2198,8 +2090,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.08,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "expense": "管理費 經理公司之報酬係按本基金淨資產價值依下列所訂比率，逐日累計計算，並自本基金成立日起每曆月給付乙次。\r\n(一)本基金淨資產價值低於新臺幣參佰億元（含）時，按每年百分之零點玖零（0.90%）之比率計算。\r\n(二)本基金淨資產價值超過新臺幣參佰億元時，按每年百分之零點捌伍（0.85%）之比率計算。；保管費 基金保管機構之報酬係按本基金淨資產價值每年百分之零點壹伍（0.15％）之比率，由經理公司逐日累計計算，自本基金成立日起每曆月給付乙次。",
     "distribution": "月配息",
     "issuer": "聯博證券投資信託股份有限公司",
@@ -2262,8 +2154,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.49,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "expense": "管理費 經理公司之報酬係按本基金淨資產價值依下列所訂比率，逐日累計計算，並自本基金成立日起每曆月給付乙次。\r\n(一)本基金淨資產價值低於新臺幣參佰億元（含）時，按每年百分之零點玖伍（0.95％）之比率計算。\r\n(二)本基金淨資產價值超過新臺幣參佰億元時，按每年百分之零點玖零（0.90％）之比率計算。；保管費 基金保管機構之報酬係按本基金淨資產價值每年百分之零點壹伍（0.15％）之比率，由經理公司逐日累計計算，自本基金成立日起每曆月給付乙次。",
     "distribution": "年配息",
     "issuer": "聯博證券投資信託股份有限公司",
@@ -2325,7 +2217,7 @@
     "date": "2027-01-11",
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
-    "asOf": "2026-12-25"
+    "asOf": "2026-12-26"
   },
   {
     "code": "0050",
@@ -2334,8 +2226,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 89.25,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "陳重銓",
     "index": "富時臺灣證券交易所臺灣50指數",
@@ -2363,10 +2255,6 @@
     "distribution": "每年6月30日及12月31日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。",
     "nav": 89.08,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 90.45
-      },
       {
         "日期": "2026/11/26",
         "淨值": 92.09
@@ -2464,8 +2352,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 113.65,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "邱鉦淵",
     "index": "臺灣中型100指數",
@@ -2493,10 +2381,6 @@
     "distribution": "每年10月31日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。",
     "nav": 113.77,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 108.64
-      },
       {
         "日期": "2026/11/26",
         "淨值": 113.41
@@ -2594,8 +2478,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 52.2,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "洪珮甄",
     "index": "臺灣證券交易所臺灣資訊科技指數",
@@ -2623,10 +2507,6 @@
     "distribution": "本基金成立日後，經理公司應於收益評價日（即每年3月31日，該日為非營業日則延至次一營業日）之本基金淨資產價值進行當年度收益分配之評價。",
     "nav": 52.11,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 52.29
-      },
       {
         "日期": "2026/11/26",
         "淨值": 53.14
@@ -2724,8 +2604,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 24.42,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "陳威志",
     "index": "電子類加權股價指數",
@@ -2757,10 +2637,6 @@
     "distribution": "無",
     "nav": 24.37,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 194.76
-      },
       {
         "日期": "2026/11/26",
         "淨值": 199.6
@@ -2842,8 +2718,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 37.96,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "程惇亞",
     "index": "MSCI台灣金融指數",
@@ -2972,8 +2848,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 44.76,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "陳威志",
     "index": "臺灣高股息指數",
@@ -3001,10 +2877,6 @@
     "distribution": "每年3月底、6月底、9月底、12月底為收益分配評價日，進行收益分配評價計算。",
     "nav": 44.82,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 45.53
-      },
       {
         "日期": "2026/11/26",
         "淨值": 47.34
@@ -3102,8 +2974,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 266.0,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳又又吉",
     "index": "MSCI台灣指數",
@@ -3119,10 +2991,6 @@
     "distribution": "自成立日後，經理公司應於收益評價日(即每年6月30日)檢視自成立日起至該收益評價日止，基金之累計報酬率與標的指數累計報酬率之差額，如基金之累計報酬率大於標的指數累計報酬率1%以上者，富邦投信即可裁量是否為收益分配。",
     "nav": 264.64,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 268.27
-      },
       {
         "日期": "2026/11/26",
         "淨值": 273.5
@@ -3218,8 +3086,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 21.82,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "張克豪",
     "index": "滬深300指數",
@@ -3328,8 +3196,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 161.3,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "程惇亞",
     "index": "MSCIR臺灣指數",
@@ -3357,10 +3225,6 @@
     "distribution": "每年6月30日及12月31日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。",
     "nav": 160.84,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 163.06
-      },
       {
         "日期": "2026/11/26",
         "淨值": 166.28
@@ -3458,8 +3322,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 191.05,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐證券投資信託股份有限公司",
     "manager": "林永祥",
     "index": "臺灣證券交易所發行量加權股價指數",
@@ -3586,8 +3450,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 38.7,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "林旻致",
     "index": "上証180指數",
@@ -3597,10 +3461,6 @@
     "distribution": "不分配",
     "nav": 38.85,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 38.27
-      },
       {
         "日期": "2026/11/26",
         "淨值": 38.3
@@ -3696,8 +3556,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 37.2,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "李舒禾",
     "index": "上證50指數",
@@ -3707,10 +3567,6 @@
     "distribution": "不分配",
     "nav": 37.31,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 37.29
-      },
       {
         "日期": "2026/11/26",
         "淨值": 37.29
@@ -3805,8 +3661,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.88,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "廖崇文",
     "index": "滬深300指數",
@@ -3816,10 +3672,6 @@
     "distribution": "無收益分配",
     "nav": 29.02,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 28.88
-      },
       {
         "日期": "2026/11/26",
         "淨值": 28.86
@@ -3915,8 +3767,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 200.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "洪珮甄",
     "index": "富時臺灣證券交易所臺灣50指數",
@@ -3944,10 +3796,6 @@
     "distribution": "本基金成立日後，經理公司應於收益評價日(即每年6月30日、10月31日)之本基金淨資產價值進行當年度收益分配之評價。(收益分配標準請詳閱本基金公開說明書)",
     "nav": 200.4,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 203.5
-      },
       {
         "日期": "2026/11/26",
         "淨值": 207.19
@@ -4044,7 +3892,7 @@
     "date": "2016-08-08",
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳仲愷",
     "index": "上証180指數",
@@ -4054,10 +3902,6 @@
     "distribution": "不分配",
     "nav": 7.86,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.72
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.72
@@ -4153,8 +3997,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 23.46,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "曾逸江",
     "index": "臺灣50指數",
@@ -4164,10 +4008,6 @@
     "distribution": "無收益分配",
     "nav": 23.49,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 24.08
-      },
       {
         "日期": "2026/11/26",
         "淨值": 25.46
@@ -4263,8 +4103,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.39,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "陳威志",
     "index": "臺灣50指數",
@@ -4274,10 +4114,6 @@
     "distribution": "無收益分配",
     "nav": 11.38,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.62
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.2
@@ -4373,8 +4209,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 38.42,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "林旻致",
     "index": "上証180兩倍槓桿指數",
@@ -4384,10 +4220,6 @@
     "distribution": "無收益分配",
     "nav": 38.58,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 37.31
-      },
       {
         "日期": "2026/11/26",
         "淨值": 37.57
@@ -4483,8 +4315,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 3.47,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "溫芳儀",
     "index": "上証180反向指數",
@@ -4494,14 +4326,6 @@
     "distribution": "無收益分配",
     "nav": 3.5,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 3.54
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 3.58
-      },
       {
         "日期": "2026/11/26",
         "淨值": 3.56
@@ -4597,8 +4421,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 37.25,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "洪佑銘",
     "index": "標普高盛黃金ER指數(S&P GSCI Gold Excess Return Index)",
@@ -4608,14 +4432,6 @@
     "distribution": "無收益分配",
     "nav": 36.79,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 36.5
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 36.25
-      },
       {
         "日期": "2026/11/26",
         "淨值": 36.25
@@ -4707,8 +4523,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 24.85,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "楊庭杰",
     "index": "富時中國A50指數",
@@ -4718,14 +4534,6 @@
     "distribution": "無收益分配",
     "nav": 24.93,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 25.15
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 24.89
-      },
       {
         "日期": "2026/11/26",
         "淨值": 24.96
@@ -4821,8 +4629,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.55,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "楊庭杰",
     "index": "富時中國A50指數",
@@ -4832,14 +4640,6 @@
     "distribution": "無收益分配",
     "nav": 7.54,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 7.62
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.5
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.56
@@ -4935,8 +4735,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 16.03,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "李舒禾",
     "index": "滬深300日報酬正向兩倍指數(CSI300 Daily Return Leveraged 2X Index)",
@@ -4946,10 +4746,6 @@
     "distribution": "無收益分配",
     "nav": 16.11,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 15.64
-      },
       {
         "日期": "2026/11/26",
         "淨值": 15.73
@@ -5045,8 +4841,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.56,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "張克豪",
     "index": "滬深300日報酬反向一倍指數(CSI300 Daily Return Inversed Index)",
@@ -5056,10 +4852,6 @@
     "distribution": "無收益分配",
     "nav": 7.56,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.72
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.67
@@ -5155,8 +4947,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 12.58,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳仲愷",
     "index": "深証100指數",
@@ -5166,10 +4958,6 @@
     "distribution": "無收益分配",
     "nav": 12.6,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12.6
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.63
@@ -5265,8 +5053,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 97.55,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳意雯",
     "index": "東証正向2倍指數",
@@ -5276,10 +5064,6 @@
     "distribution": "無收益分配",
     "nav": 97.85,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 89.62
-      },
       {
         "日期": "2026/11/26",
         "淨值": 89.84
@@ -5375,8 +5159,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 3.78,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "林威宇",
     "index": "東証反向1倍指數",
@@ -5386,10 +5170,6 @@
     "distribution": "無收益分配",
     "nav": 3.76,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 3.96
-      },
       {
         "日期": "2026/11/26",
         "淨值": 3.96
@@ -5485,8 +5265,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.2,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "黃議玄",
     "index": "標普高盛原油ER指數(S&P GSCI Crude Oil Enhanced Excess Return)",
@@ -5496,10 +5276,6 @@
     "distribution": "無收益分配",
     "nav": 29.36,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 29.85
-      },
       {
         "日期": "2026/11/26",
         "淨值": 29.85
@@ -5591,8 +5367,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 14.87,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "洪祥益",
     "index": "中小企業100指數(SZSE SME 100 Index)",
@@ -5602,10 +5378,6 @@
     "distribution": "無收益分配",
     "nav": 14.93,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 14.54
-      },
       {
         "日期": "2026/11/26",
         "淨值": 14.45
@@ -5700,7 +5472,7 @@
     "date": "2016-08-26",
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "洪祥益",
     "index": "中小企業100指數(SZSE SME 100 Index)",
@@ -5710,10 +5482,6 @@
     "distribution": "無收益分配",
     "nav": 3.01,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 2.91
-      },
       {
         "日期": "2026/11/26",
         "淨值": 2.9
@@ -5809,8 +5577,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 55.7,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳意雯",
     "index": "東証股價指數",
@@ -5820,10 +5588,6 @@
     "distribution": "無收益分配",
     "nav": 55.69,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 53.18
-      },
       {
         "日期": "2026/11/26",
         "淨值": 53.31
@@ -5919,8 +5683,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 77.1,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "盧永祥",
     "index": "標普指數(S&P 500R)",
@@ -5930,10 +5694,6 @@
     "distribution": "每年9月30日為收益分配評價日，進行收益分配評價計算",
     "nav": 76.87,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 74.88
-      },
       {
         "日期": "2026/11/26",
         "淨值": 74.88
@@ -6025,8 +5785,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 128.85,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "方雅婷",
     "index": "標普500 2倍槓桿指數(S&P 500R PR 2X Leverage Carry-Free Daily Index)",
@@ -6036,10 +5796,6 @@
     "distribution": "無收益分配",
     "nav": 128.26,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 122.71
-      },
       {
         "日期": "2026/11/26",
         "淨值": 122.71
@@ -6131,8 +5887,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 4.09,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "方雅婷",
     "index": "標普500反向指數(S&P 500 PR Inverse Carry Free Daily)",
@@ -6142,10 +5898,6 @@
     "distribution": "無收益分配",
     "nav": 4.11,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 4.23
-      },
       {
         "日期": "2026/11/26",
         "淨值": 4.23
@@ -6237,8 +5989,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.9,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "廖崇文",
     "index": "恒指槓桿指數",
@@ -6248,10 +6000,6 @@
     "distribution": "無收益分配",
     "nav": 13.92,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 13.05
-      },
       {
         "日期": "2026/11/26",
         "淨值": 13.3
@@ -6347,8 +6095,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 5.71,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "廖崇文",
     "index": "恒指短倉指數",
@@ -6358,10 +6106,6 @@
     "distribution": "無收益分配",
     "nav": 5.77,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6
-      },
       {
         "日期": "2026/11/26",
         "淨值": 5.92
@@ -6457,8 +6201,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 36.81,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "溫芳儀",
     "index": "NIFTY指數",
@@ -6468,10 +6212,6 @@
     "distribution": "無收益分配",
     "nav": 37.45,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 38.1
-      },
       {
         "日期": "2026/11/26",
         "淨值": 38.08
@@ -6563,8 +6303,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 50.1,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "林旻致",
     "index": "NIFTY正向2倍指數",
@@ -6574,10 +6314,6 @@
     "distribution": "無收益分配",
     "nav": 50.95,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 52.76
-      },
       {
         "日期": "2026/11/26",
         "淨值": 53.17
@@ -6669,8 +6405,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.55,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "洪珮甄",
     "index": "NIFTY反向1倍指數",
@@ -6680,10 +6416,6 @@
     "distribution": "無收益分配",
     "nav": 6.48,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.38
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.36
@@ -6775,8 +6507,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.58,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "楊庭杰",
     "index": "富時中國A50指數",
@@ -6786,10 +6518,6 @@
     "distribution": "無收益分配",
     "nav": 26.78,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 26
-      },
       {
         "日期": "2026/11/26",
         "淨值": 26.17
@@ -6885,8 +6613,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.66,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "楊庭杰",
     "index": "富時中國A50指數",
@@ -6896,10 +6624,6 @@
     "distribution": "無收益分配",
     "nav": 6.68,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.83
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.79
@@ -6995,8 +6719,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 71.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "游凱卉",
     "index": "日經225指數",
@@ -7006,10 +6730,6 @@
     "distribution": "無收益分配",
     "nav": 71.89,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 68.04
-      },
       {
         "日期": "2026/11/26",
         "淨值": 68.56
@@ -7105,8 +6825,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 21.74,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "游凱卉",
     "index": "日經225指數",
@@ -7116,10 +6836,6 @@
     "distribution": "無收益分配",
     "nav": 21.75,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 20.51
-      },
       {
         "日期": "2026/11/26",
         "淨值": 20.75
@@ -7215,8 +6931,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 45.84,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "許家瑋",
     "index": "歐洲STOXX50指數(EURO STOXX 50R PR in EUR)",
@@ -7236,10 +6952,6 @@
     "distribution": "每年9月30日為收益分配評價日，進行收益分配評價計算",
     "nav": 45.58,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 43.27
-      },
       {
         "日期": "2026/11/26",
         "淨值": 44.12
@@ -7331,8 +7043,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 78.65,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "許家瑋",
     "index": "日經225指數(Nikkei Stock Average)",
@@ -7342,10 +7054,6 @@
     "distribution": "每年9月30日為收益分配評價日，進行收益分配評價計算",
     "nav": 78.67,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 74.06
-      },
       {
         "日期": "2026/11/26",
         "淨值": 74.69
@@ -7441,8 +7149,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 23.68,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "洪珮甄",
     "index": "NASDAQ-100指數",
@@ -7452,10 +7160,6 @@
     "distribution": "無收益分配",
     "nav": 23.68,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 22.07
-      },
       {
         "日期": "2026/11/26",
         "淨值": 22.07
@@ -7547,8 +7251,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 65.3,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "蘇鼎宇",
     "index": "臺指日報酬兩倍指數",
@@ -7558,10 +7262,6 @@
     "distribution": "無收益分配",
     "nav": 65.52,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 66.84
-      },
       {
         "日期": "2026/11/26",
         "淨值": 71.62
@@ -7657,8 +7357,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 1.83,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "蘇鼎宇",
     "index": "臺指反向一倍指數",
@@ -7668,10 +7368,6 @@
     "distribution": "無收益分配",
     "nav": 1.83,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 1.87
-      },
       {
         "日期": "2026/11/26",
         "淨值": 1.8
@@ -7767,8 +7463,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.01,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳仲愷",
     "index": "恒生國企槓桿指數",
@@ -7778,10 +7474,6 @@
     "distribution": "無收益分配",
     "nav": 8.06,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.28
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.49
@@ -7878,7 +7570,7 @@
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.82,
     "priceFetchedAt": "2026-12-24",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳仲愷",
     "index": "恒生國企短倉指數",
@@ -7888,10 +7580,6 @@
     "distribution": "無收益分配",
     "nav": 9.82,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 10.37
-      },
       {
         "日期": "2026/11/26",
         "淨值": 10.22
@@ -7987,8 +7675,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 60.75,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "蘇鼎宇",
     "index": "道瓊斯工業平均指數",
@@ -7998,10 +7686,6 @@
     "distribution": "無收益分配",
     "nav": 60.58,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 60.77
-      },
       {
         "日期": "2026/11/26",
         "淨值": 60.77
@@ -8093,8 +7777,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 18.32,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "蘇鼎宇",
     "index": "道瓊斯工業平均指數",
@@ -8104,10 +7788,6 @@
     "distribution": "無收益分配",
     "nav": 18.3,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 18.32
-      },
       {
         "日期": "2026/11/26",
         "淨值": 18.32
@@ -8199,8 +7879,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 5.59,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "蘇鼎宇",
     "index": "道瓊單日反向指數",
@@ -8210,10 +7890,6 @@
     "distribution": "無收益分配",
     "nav": 5.62,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 5.63
-      },
       {
         "日期": "2026/11/26",
         "淨值": 5.63
@@ -8305,8 +7981,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 169.9,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳婉寧",
     "index": "NASDAQ-100正向2倍指數",
@@ -8316,10 +7992,6 @@
     "distribution": "無收益分配",
     "nav": 169.24,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 149.5
-      },
       {
         "日期": "2026/11/26",
         "淨值": 149.5
@@ -8411,8 +8083,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 2.54,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "蘇筱婷",
     "index": "NASDAQ-100反向1倍指數",
@@ -8422,10 +8094,6 @@
     "distribution": "無收益分配",
     "nav": 2.54,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 2.73
-      },
       {
         "日期": "2026/11/26",
         "淨值": 2.73
@@ -8517,8 +8185,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.35,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "洪佑銘",
     "index": "標普高盛原油日報酬反向一倍ER指數(S&P GSCI Crude Oil 1x Inverse Index ER)",
@@ -8528,10 +8196,6 @@
     "distribution": "無收益分配",
     "nav": 11.28,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.22
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.22
@@ -8623,8 +8287,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 33.55,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "陳易廷",
     "index": "標普高盛黃金日報酬反向一倍ER指數(S&P GSCI Gold 1x Inverse Index ER)",
@@ -8634,10 +8298,6 @@
     "distribution": "無收益分配",
     "nav": 33.97,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 34.62
-      },
       {
         "日期": "2026/11/26",
         "淨值": 34.62
@@ -8729,8 +8389,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 196.0,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "林威宇",
     "index": "臺灣證券交易所發行量加權股價日報酬正向兩倍指數",
@@ -8740,10 +8400,6 @@
     "distribution": "無收益分配",
     "nav": 196.66,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 200.51
-      },
       {
         "日期": "2026/11/26",
         "淨值": 214.82
@@ -8839,8 +8495,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.29,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "王素珍",
     "index": "臺灣證券交易所發行量加權股價日報酬反向一倍指數",
@@ -8850,10 +8506,6 @@
     "distribution": "無收益分配",
     "nav": 6.26,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.38
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.14
@@ -8949,8 +8601,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 47.75,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "張晏禎",
     "index": "那斯達克生技指數（Nasdaq Biotechnology Index）",
@@ -8960,10 +8612,6 @@
     "distribution": "無收益分配",
     "nav": 47.87,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 47.15
-      },
       {
         "日期": "2026/11/26",
         "淨值": 47.15
@@ -9055,8 +8703,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.18,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "蕭開豪",
     "index": "ICE美國政府20+年期債券2倍槓桿指數(ICE U.S. Treasury 20+ Year Bond 2X Leveraged Index)",
@@ -9066,10 +8714,6 @@
     "distribution": "無收益分配",
     "nav": 6.15,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.52
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.52
@@ -9161,8 +8805,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 22.4,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "陳柏彰",
     "index": "ICE美國政府20+年期債券1倍反向指數(ICE U.S. Treasury 20+ Year Bond 1X Inverse Index)",
@@ -9172,10 +8816,6 @@
     "distribution": "無收益分配",
     "nav": 22.58,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 21.98
-      },
       {
         "日期": "2026/11/26",
         "淨值": 21.98
@@ -9268,7 +8908,7 @@
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 21.99,
     "priceFetchedAt": "2026-12-24",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "黃議玄",
     "index": "標普美元ER指數(S&P US Dollar Futures Index ER)",
@@ -9278,10 +8918,6 @@
     "distribution": "無收益分配",
     "nav": 22.16,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 21.58
-      },
       {
         "日期": "2026/11/26",
         "淨值": 21.58
@@ -9374,7 +9010,7 @@
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 24.69,
     "priceFetchedAt": "2026-12-24",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "陳易廷",
     "index": "標普美元日報酬正向兩倍ER指數(S&P US Dollar Futures 2x Leverage Daily Index ER)",
@@ -9384,10 +9020,6 @@
     "distribution": "無收益分配",
     "nav": 24.8,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 23.54
-      },
       {
         "日期": "2026/11/26",
         "淨值": 23.54
@@ -9479,8 +9111,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 14.15,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "潘昶安",
     "index": "標普美元日報酬反向一倍ER指數(S&P US Dollar Futures 1x Inverse Daily Index ER)",
@@ -9490,10 +9122,6 @@
     "distribution": "無收益分配",
     "nav": 14.2,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 14.6
-      },
       {
         "日期": "2026/11/26",
         "淨值": 14.6
@@ -9585,8 +9213,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.53,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "洪祥益",
     "index": "臺指日報酬兩倍指數",
@@ -9596,10 +9224,6 @@
     "distribution": "無收益分配",
     "nav": 7.55,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.7
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.25
@@ -9695,8 +9319,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 1.14,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "洪祥益",
     "index": "臺指反向一倍指數",
@@ -9706,10 +9330,6 @@
     "distribution": "無收益分配",
     "nav": 1.13,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 1.16
-      },
       {
         "日期": "2026/11/26",
         "淨值": 1.12
@@ -9805,8 +9425,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.16,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "林淑娟",
     "index": "彭博20年期(以上)美國公債單日正向2倍指數",
@@ -9816,10 +9436,6 @@
     "distribution": "無收益分配",
     "nav": 6.14,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.5
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.5
@@ -9911,8 +9527,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 23.59,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "林淑娟",
     "index": "彭博20年期(以上)美國公債單日反向1倍指數",
@@ -9922,10 +9538,6 @@
     "distribution": "無收益分配",
     "nav": 23.7,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 23.09
-      },
       {
         "日期": "2026/11/26",
         "淨值": 23.09
@@ -10017,8 +9629,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 59.7,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐國際證券投資信託股份有限公司",
     "manager": "詹佳",
     "index": "藍籌30指數",
@@ -10046,10 +9658,6 @@
     "distribution": "每年4月30日及10月31日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。",
     "nav": 59.4,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 59.73
-      },
       {
         "日期": "2026/11/26",
         "淨值": 61.75
@@ -10147,8 +9755,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 75.8,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "溫芳儀",
     "index": "臺灣證券交易所公司治理100 指數",
@@ -10176,10 +9784,6 @@
     "distribution": "本基金成立日後，經理公司應於收益評價日(即每年6月30日、10月31日)之本基金淨資產價值進行當年度收益分配之評價。(收益分配標準請詳閱本基金公開說明書)",
     "nav": 75.86,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 76.74
-      },
       {
         "日期": "2026/11/26",
         "淨值": 78.12
@@ -10277,8 +9881,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 23.4,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "街口證券投資信託股份有限公司",
     "manager": "鍾元怡",
     "index": "標普高盛黃豆ER指數(S&P GSCI Soybeans Excess Return Index)",
@@ -10288,10 +9892,6 @@
     "distribution": "無收益分配",
     "nav": 23.35,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 22.61
-      },
       {
         "日期": "2026/11/26",
         "淨值": 22.61
@@ -10383,8 +9983,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 16.79,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "謝仲愷",
     "index": "恒生中國企業指數",
@@ -10394,10 +9994,6 @@
     "distribution": "無收益分配",
     "nav": 16.82,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 15.91
-      },
       {
         "日期": "2026/11/26",
         "淨值": 16.13
@@ -10493,8 +10089,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 37.29,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "張辰煜",
     "index": "臺灣指數公司低波動股利精選30指數",
@@ -10522,10 +10118,6 @@
     "distribution": "每半年收益分配",
     "nav": 37.33,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 38.73
-      },
       {
         "日期": "2026/11/26",
         "淨值": 38.97
@@ -10623,8 +10215,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 25.19,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "林淑娟",
     "index": "標普500低波高息指數",
@@ -10652,10 +10244,6 @@
     "distribution": "每半年收益分配",
     "nav": 25.58,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 26.3
-      },
       {
         "日期": "2026/11/26",
         "淨值": 26.3
@@ -10749,8 +10337,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 18.01,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "王惜安",
     "index": "MSCI 中國指數(MSCI China Index)",
@@ -10760,10 +10348,6 @@
     "distribution": "無收益分配",
     "nav": 17.99,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 17.11
-      },
       {
         "日期": "2026/11/26",
         "淨值": 17.11
@@ -10855,8 +10439,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 18.06,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "陳易廷",
     "index": "標普日圓期貨日報酬正向2倍ER指數(S&P Japanese Yen Futures 2x Leverage Daily ER Index)",
@@ -10866,10 +10450,6 @@
     "distribution": "無收益分配",
     "nav": 18.04,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 18.76
-      },
       {
         "日期": "2026/11/26",
         "淨值": 18.76
@@ -10962,7 +10542,7 @@
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 33.11,
     "priceFetchedAt": "2026-12-24",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "黃議玄",
     "index": "標普日圓期貨日報酬反向1倍ER指數(S&P Japanese Yen Futures 1x Inverse Daily ER Index)",
@@ -10972,10 +10552,6 @@
     "distribution": "無收益分配",
     "nav": 33.35,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 32.74
-      },
       {
         "日期": "2026/11/26",
         "淨值": 32.74
@@ -11067,8 +10643,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 53.45,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "潘昶安",
     "index": "標普高盛黃金日報酬正向兩倍ER指數(S&P GSCI Gold 2x Leveraged Index ER)",
@@ -11078,10 +10654,6 @@
     "distribution": "無收益分配",
     "nav": 52.1,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 50.77
-      },
       {
         "日期": "2026/11/26",
         "淨值": 50.77
@@ -11173,8 +10745,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 39.9,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳婉寧",
     "index": "富時發展歐洲指數",
@@ -11184,10 +10756,6 @@
     "distribution": "無收益分配",
     "nav": 39.88,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 38.89
-      },
       {
         "日期": "2026/11/26",
         "淨值": 39.64
@@ -11279,8 +10847,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 18.69,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "曹君龍",
     "index": "彭博1至5年期美元高收益債券(不含中國)發行量五億美元產業10%上限指數(Bloomberg US High Yield 1-5 year ex China 500mln 10% Sector Capped Index)",
@@ -11308,10 +10876,6 @@
     "distribution": "每季",
     "nav": 18.69,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 19.02
-      },
       {
         "日期": "2026/11/26",
         "淨值": 19.02
@@ -11405,13 +10969,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.21,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "許忠成",
     "index": "彭博新興市場10年期以上美元投資等級債券(不含中國)國家10%上限指數(Bloomberg EM USD ex China Investment Grade 10 year 10% Country Capped Index)",
     "type": "債券及固定收益ETF",
-    "aum": "132.7 億元",
+    "aum": "132.5 億元",
     "dividends": [
       {
         "發放日": "2027-01-14",
@@ -11434,10 +10998,6 @@
     "distribution": "每季",
     "nav": 15.2,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 15.57
-      },
       {
         "日期": "2026/11/26",
         "淨值": 15.57
@@ -11531,13 +11091,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.65,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "曹君龍",
     "index": "富時NAREIT抵押權型不動產投資信託指數(FTSE NAREIT Mortgage REITs Index)",
     "type": "國外股票ETF",
-    "aum": "408.0 億元",
+    "aum": "415.0 億元",
     "dividends": [
       {
         "發放日": "2027-01-14",
@@ -11560,10 +11120,6 @@
     "distribution": "每季",
     "nav": 6.68,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.95
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.95
@@ -11657,13 +11213,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 57.8,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "蔡宗勳",
     "index": "臺灣指數公司特選高股息低波動指數",
     "type": "台股ETF",
-    "aum": "992.5 億元",
+    "aum": "986.3 億元",
     "dividends": [
       {
         "發放日": "2027-01-11",
@@ -11686,10 +11242,6 @@
     "distribution": "每年2月底、5月底、8月底、11月底為收益分配評價日，進行收益分配評價計算",
     "nav": 57.8,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 59.02
-      },
       {
         "日期": "2026/11/26",
         "淨值": 59.86
@@ -11787,13 +11339,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 22.92,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "李鈺涵",
     "index": "道瓊美國地產指數(Dow Jones U.S. Real Estate Index)",
     "type": "國外股票ETF",
-    "aum": "3.8 億元",
+    "aum": "3.9 億元",
     "dividends": [
       {
         "發放日": "2026-11-13",
@@ -11816,10 +11368,6 @@
     "distribution": "季配息",
     "nav": 22.89,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 22.38
-      },
       {
         "日期": "2026/11/26",
         "淨值": 22.38
@@ -11913,21 +11461,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 59.55,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "街口證券投資信託股份有限公司",
     "manager": "林泳光",
     "index": "標普高盛布蘭特原油日報酬正向兩倍ER指數(S&P GSCI Brent Crude 2X leveraged ER Index)",
     "type": "期貨槓反ETF",
-    "aum": "26.4 億元",
+    "aum": "25.5 億元",
     "expense": "管理費 1%；保管費 0.15%",
     "distribution": "無收益分配",
     "nav": 60.54,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 61.6
-      },
       {
         "日期": "2026/11/26",
         "淨值": 61.6
@@ -12019,13 +11563,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.81,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "蘇筱婷",
     "index": "標普美國特別股指數",
     "type": "國外股票ETF",
-    "aum": "16.0 億元",
+    "aum": "16.1 億元",
     "dividends": [
       {
         "發放日": "2026-11-12",
@@ -12048,10 +11592,6 @@
     "distribution": "季分配",
     "nav": 13.88,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 13.67
-      },
       {
         "日期": "2026/11/26",
         "淨值": 13.67
@@ -12145,13 +11685,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 48.65,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "第一金證券投資信託股份有限公司",
     "manager": "曾萬勝",
     "index": "臺灣指數公司工業菁英30指數",
     "type": "台股ETF",
-    "aum": "22.3 億元",
+    "aum": "21.4 億元",
     "dividends": [
       {
         "發放日": "2027-01-13",
@@ -12174,10 +11714,6 @@
     "distribution": "季分配",
     "nav": 48.65,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 49.61
-      },
       {
         "日期": "2026/11/26",
         "淨值": 51.38
@@ -12275,13 +11811,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.4,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "林旻致",
     "index": "道瓊斯台灣優質高股息30指數",
     "type": "台股ETF",
-    "aum": "18.2 億元",
+    "aum": "18.0 億元",
     "dividends": [
       {
         "發放日": "2027-01-12",
@@ -12304,10 +11840,6 @@
     "distribution": "月配",
     "nav": 26.62,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 24.82
-      },
       {
         "日期": "2026/11/26",
         "淨值": 25.68
@@ -12403,13 +11935,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 84.0,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "劉昌祚",
     "index": "富時台灣高股息低波動指數(FTSE Taiwan High Dividend Low Volatility Index)",
     "type": "台股ETF",
-    "aum": "16.7 億元",
+    "aum": "16.6 億元",
     "dividends": [
       {
         "發放日": "2026-12-14",
@@ -12432,10 +11964,6 @@
     "distribution": "每季",
     "nav": 84.53,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 87.03
-      },
       {
         "日期": "2026/11/26",
         "淨值": 89.49
@@ -12533,13 +12061,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 50.6,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "蘇筱婷",
     "index": "臺灣指數公司中小型A級動能50指數",
     "type": "台股ETF",
-    "aum": "33.3 億元",
+    "aum": "31.4 億元",
     "dividends": [
       {
         "發放日": "2026-11-12",
@@ -12562,10 +12090,6 @@
     "distribution": "收益評價日為每年 3 月 31 日 及每年 9 月 30 日(收益分配標準請詳閱本基金公開說明書)",
     "nav": 50.63,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 47.74
-      },
       {
         "日期": "2026/11/26",
         "淨值": 50.8
@@ -12663,13 +12187,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 80.7,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "江宇騰",
     "index": "臺韓資訊科技指數",
     "type": "台股ETF",
-    "aum": "88.9 億元",
+    "aum": "84.5 億元",
     "dividends": [
       {
         "發放日": "2026-08-11",
@@ -12692,10 +12216,6 @@
     "distribution": "半年配(6月、12月最後一個日曆日為評價日)",
     "nav": 80.64,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 77.38
-      },
       {
         "日期": "2026/11/26",
         "淨值": 79.46
@@ -12793,13 +12313,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.07,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "陳世偉",
     "index": "富時新興市場(納入A股)指數",
     "type": "國外股票ETF",
-    "aum": "2.0 億元",
+    "aum": "1.8 億元",
     "dividends": [
       {
         "發放日": "2026-08-11",
@@ -12822,10 +12342,6 @@
     "distribution": "半年配(6月、12月最後一個日曆日為評價日)",
     "nav": 29.4,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 29.22
-      },
       {
         "日期": "2026/11/26",
         "淨值": 29.54
@@ -12919,21 +12435,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 39.11,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "游凱卉",
     "index": "納斯達克CTA全球人工智慧及機器人指數",
     "type": "國外股票ETF",
-    "aum": "9.4 億元",
+    "aum": "9.3 億元",
     "expense": "管理費 0.85%；保管費 0.25%",
     "distribution": "無",
     "nav": 38.71,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 35.54
-      },
       {
         "日期": "2026/11/26",
         "淨值": 35.54
@@ -13024,21 +12536,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 33.3,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "潘昶安",
     "index": "道瓊白銀ER指數(Dow Jones Commodity Index Silver Excess Return)",
     "type": "期貨ETF",
-    "aum": "85.8 億元",
+    "aum": "83.1 億元",
     "expense": "管理費 1.0%；保管費 0.15%",
     "distribution": "無收益分配",
     "nav": 32.62,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 31.65
-      },
       {
         "日期": "2026/11/26",
         "淨值": 31.65
@@ -13130,13 +12638,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 24.5,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "李舒禾",
     "index": "MSCI中國A股國際通指數(MSCI China A Inclusion Index)",
     "type": "國外股票ETF",
-    "aum": "6.1 億元",
+    "aum": "6.0 億元",
     "dividends": [
       {
         "發放日": "2025-11-14",
@@ -13159,10 +12667,6 @@
     "distribution": "每年9月30日為收益分配評價日，進行收益分配評價計算",
     "nav": 24.55,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 24.1
-      },
       {
         "日期": "2026/11/26",
         "淨值": 24.06
@@ -13254,21 +12758,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 21.23,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "陳雯卿",
     "index": "MSCI 中國外資自由投資50不含A及B股指數",
     "type": "國外股票ETF",
-    "aum": "48.0 億元",
+    "aum": "48.8 億元",
     "expense": "管理費 0.99%；保管費 0.18%",
     "distribution": "無",
     "nav": 21.14,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 20.2
-      },
       {
         "日期": "2026/11/26",
         "淨值": 20.39
@@ -13359,21 +12859,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.19,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "陳雯卿",
     "index": "MSCI中國外資自由投資50不含A及B股單日正向2倍指數",
     "type": "股票槓反ETF",
-    "aum": "54.9 億元",
+    "aum": "55.7 億元",
     "expense": "管理費 0.99%；保管費 0.2%",
     "distribution": "無",
     "nav": 7.12,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.54
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.73
@@ -13464,21 +12960,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 138.85,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一證券投資信託股份有限公司",
     "manager": "林良一",
     "index": "NYSE FANG+ Index",
     "type": "國外股票ETF",
-    "aum": "368.1 億元",
+    "aum": "369.2 億元",
     "expense": "管理費 0.85%；保管費 0.18%",
     "distribution": "無",
     "nav": 138.79,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 124.94
-      },
       {
         "日期": "2026/11/26",
         "淨值": 124.94
@@ -13569,8 +13061,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 99.2,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "方雅婷",
     "index": "STOXX全球人工智慧指數(STOXXR Global Artificial Intelligence Index)",
@@ -13580,10 +13072,6 @@
     "distribution": "無",
     "nav": 99.37,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 87.5
-      },
       {
         "日期": "2026/11/26",
         "淨值": 87.5
@@ -13674,8 +13162,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.53,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "街口證券投資信託股份有限公司",
     "manager": "林泳光",
     "index": "道瓊銅ER指數(Dow Jones Commodity Index North American Copper Excess Return Index)",
@@ -13685,10 +13173,6 @@
     "distribution": "無收益分配",
     "nav": 28.29,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 28.06
-      },
       {
         "日期": "2026/11/26",
         "淨值": 28.06
@@ -13780,8 +13264,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 59.85,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "林淑娟",
     "index": "標普北美科技行業指數",
@@ -13809,10 +13293,6 @@
     "distribution": "以每年8月最後一個日曆日為評價日",
     "nav": 59.83,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 54.5
-      },
       {
         "日期": "2026/11/26",
         "淨值": 54.5
@@ -13906,8 +13386,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 14.46,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "盧永祥",
     "index": "標普美國高收益特別股指數(S&P U.S. High Yield Preferred Stock Index)",
@@ -13935,10 +13415,6 @@
     "distribution": "每年1月底、4月底、7月底、10月底為收益分配評價日，進行收益分配評價計算",
     "nav": 14.79,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 14.93
-      },
       {
         "日期": "2026/11/26",
         "淨值": 14.93
@@ -14032,8 +13508,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 31.36,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "劉恆誌",
     "index": "富時15年期以上投資等級債券指數",
@@ -14061,10 +13537,6 @@
     "distribution": "每季收益分配",
     "nav": 31.43,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 31.67
-      },
       {
         "日期": "2026/11/26",
         "淨值": 31.67
@@ -14158,8 +13630,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 24.15,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳又又吉",
     "index": "中証小盤500指數",
@@ -14169,10 +13641,6 @@
     "distribution": "無收益分配",
     "nav": 24.34,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 22.58
-      },
       {
         "日期": "2026/11/26",
         "淨值": 22.51
@@ -14268,8 +13736,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 71.75,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "李翰林",
     "index": "美國費城半導體指數",
@@ -14297,10 +13765,6 @@
     "distribution": "以每年十二月最後一個日曆日為評價日",
     "nav": 71.94,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 64.4
-      },
       {
         "日期": "2026/11/26",
         "淨值": 64.4
@@ -14394,8 +13858,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 73.65,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "邱鉦淵",
     "index": "臺灣永續指數(FTSE4Good TIP Taiwan ESG Index)",
@@ -14423,10 +13887,6 @@
     "distribution": "每年1月底、4月底、7月底、10月底為收益分配評價日，進行收益分配評價計算。",
     "nav": 73.73,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 74.39
-      },
       {
         "日期": "2026/11/26",
         "淨值": 76.71
@@ -14524,8 +13984,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 64.85,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "黃鈺民",
     "index": "SG全球AI機器人精選指數",
@@ -14553,10 +14013,6 @@
     "distribution": "以每年九月最後一個日曆日為評價日",
     "nav": 64.8,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 59.4
-      },
       {
         "日期": "2026/11/26",
         "淨值": 59.4
@@ -14650,8 +14106,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 31.18,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "蘇鼎宇",
     "index": "道瓊斯工業平均單日正向2倍指數",
@@ -14661,10 +14117,6 @@
     "distribution": "無收益分配",
     "nav": 30.97,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 31.31
-      },
       {
         "日期": "2026/11/26",
         "淨值": 31.31
@@ -14756,8 +14208,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 76.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "方雅婷",
     "index": "ICE FactSet全球未來通訊指數(ICE FactSet Global NextGen Communications Index)",
@@ -14767,10 +14219,6 @@
     "distribution": "無",
     "nav": 76.99,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 70.6
-      },
       {
         "日期": "2026/11/26",
         "淨值": 70.6
@@ -14861,8 +14309,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 51.4,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "陳韻竹",
     "index": "彭博美國短期公債收益指數",
@@ -14872,10 +14320,6 @@
     "distribution": "不配息",
     "nav": 51.29,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 51.27
-      },
       {
         "日期": "2026/11/26",
         "淨值": 51.27
@@ -14967,8 +14411,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 75.7,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "沈廷陽",
     "index": "納斯達克ISE全球網路資安指數",
@@ -14978,10 +14422,6 @@
     "distribution": "無",
     "nav": 75.52,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 60.02
-      },
       {
         "日期": "2026/11/26",
         "淨值": 60.02
@@ -15072,8 +14512,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 71.0,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "李政剛",
     "index": "iSTOXX全球5G關鍵科技指數",
@@ -15083,10 +14523,6 @@
     "distribution": "無",
     "nav": 70.83,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 66.52
-      },
       {
         "日期": "2026/11/26",
         "淨值": 66.52
@@ -15178,8 +14614,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 27.71,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "江宇騰",
     "index": "MSCI臺灣ESG永續高股息精選30指數",
@@ -15207,10 +14643,6 @@
     "distribution": "季分配 (成立日起屆滿60日（含）後，以每年1，4，7，10月最後⼀個日曆日為評價日-於每年2、5、8及11月起第45個營業日前（含）進行分配)",
     "nav": 27.72,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 28.56
-      },
       {
         "日期": "2026/11/26",
         "淨值": 29.5
@@ -15308,8 +14740,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 37.19,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "蘇鼎宇",
     "index": "臺灣指數公司特選臺灣上市上櫃FactSet科技龍頭通訊指數",
@@ -15337,10 +14769,6 @@
     "distribution": "半年配(本基金成立日起屆滿六十日（含）後，以每年七、十二月最後一個日曆日為評價日，該評價日次月（即每年一、八月）起第四十五個營業日前（含）進行分配)",
     "nav": 37.09,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 39.43
-      },
       {
         "日期": "2026/11/26",
         "淨值": 40.7
@@ -15438,8 +14866,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.7,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "葉松炫",
     "index": "恒生中國高股息率指數",
@@ -15467,10 +14895,6 @@
     "distribution": "半年配 (本基金成立日起屆滿九十日（含）後，以每年六、十二月最後一個日曆日為評價日，該評價日後四十五個營業日內進行分配)",
     "nav": 15.72,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 15.15
-      },
       {
         "日期": "2026/11/26",
         "淨值": 15.22
@@ -15564,8 +14988,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 16.44,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳仲愷",
     "index": "富時越南30指數",
@@ -15575,10 +14999,6 @@
     "distribution": "不分配",
     "nav": 16.19,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 17.63
-      },
       {
         "日期": "2026/11/26",
         "淨值": 17.11
@@ -15673,8 +15093,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "張圭慧",
     "index": "NYSE FactSet臺灣ESG永續關鍵半導體指數",
@@ -15702,10 +15122,6 @@
     "distribution": "預定每季配息(本基金成立日起滿六十個日曆日含後，經理公司應按收益評價日即每年一月、四月、七月及十月最後一個日曆日之本基金淨資產價值及收入情況進行收益分配之評價。)",
     "nav": 26.84,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 26.37
-      },
       {
         "日期": "2026/11/26",
         "淨值": 27.03
@@ -15803,8 +15219,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.02,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳又又吉",
     "index": "NYSE FactSet台灣核心半導體指數",
@@ -15832,10 +15248,6 @@
     "distribution": "本基金成立日起滿九十日(含)後，經理公司應於收益評價日（即每年六月三十日及每年十月三十一日)之本基金淨資產價值進行當年度收益分配之評價。(收益分配標準請詳閱本基金公開說明書)",
     "nav": 27.99,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 26.64
-      },
       {
         "日期": "2026/11/26",
         "淨值": 27.65
@@ -15933,8 +15345,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 39.42,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "游凱卉",
     "index": "ICE FactSet 全球智能電動車指數",
@@ -16039,8 +15451,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 34.03,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "韓聖弘",
     "index": "臺灣指數公司特選小資高價30指數",
@@ -16068,10 +15480,6 @@
     "distribution": "季配息（收益評價日為每年一月、四月、七月及十月最後一個日曆日）",
     "nav": 34.11,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 33.94
-      },
       {
         "日期": "2026/11/26",
         "淨值": 35.62
@@ -16169,8 +15577,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 43.93,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "林威宇",
     "index": "MSCI ACWI IMI精選未來車30指數",
@@ -16180,10 +15588,6 @@
     "distribution": "無",
     "nav": 43.72,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 42.59
-      },
       {
         "日期": "2026/11/26",
         "淨值": 42.59
@@ -16274,8 +15678,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 21.31,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "張苡琤",
     "index": "臺灣指數公司特選臺灣上市上櫃綠能及電動車指數",
@@ -16303,10 +15707,6 @@
     "distribution": "預定每季配息(本基金成立日起滿六十個日曆日含後，經理公司應按收益評價日即每年2、5、8、11月最後一個日曆日之本基金淨資產價值及收入情況進行收益分配之評價。)",
     "nav": 21.41,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 21.52
-      },
       {
         "日期": "2026/11/26",
         "淨值": 22.46
@@ -16404,8 +15804,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.57,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳婉寧",
     "index": "NYSE FactSet全球基因免疫生技指數",
@@ -16415,14 +15815,6 @@
     "distribution": "無",
     "nav": 13.58,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 13.82
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 13.81
-      },
       {
         "日期": "2026/11/26",
         "淨值": 13.81
@@ -16514,8 +15906,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.84,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "林淑娟",
     "index": "Solactive全球基因免疫與醫療革命指數",
@@ -16525,14 +15917,6 @@
     "distribution": "無",
     "nav": 10.85,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 10.75
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 10.69
-      },
       {
         "日期": "2026/11/26",
         "淨值": 10.69
@@ -16623,8 +16007,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 21.46,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富蘭克林華美證券投資信託股份有限公司",
     "manager": "江明鴻",
     "index": "標普全球潔淨能源精選指數",
@@ -16634,14 +16018,6 @@
     "distribution": "無",
     "nav": 21.61,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 19.3
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 19.44
-      },
       {
         "日期": "2026/11/26",
         "淨值": 19.44
@@ -16733,8 +16109,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 16.67,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "林旻致",
     "index": "臺灣指數公司特選臺灣上市上櫃高股息 30 指數",
@@ -16762,10 +16138,6 @@
     "distribution": "月配",
     "nav": 16.78,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 16.68
-      },
       {
         "日期": "2026/11/26",
         "淨值": 17.07
@@ -16863,8 +16235,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.25,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐證券投資信託股份有限公司",
     "manager": "王茗冠",
     "index": "特選臺灣智能車供應鏈聯盟指數",
@@ -16892,10 +16264,6 @@
     "distribution": "年配，自成立日起滿180日(含)以後，以每年10月最後日曆日為收益評價日",
     "nav": 28.29,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 28.27
-      },
       {
         "日期": "2026/11/26",
         "淨值": 29.29
@@ -16993,8 +16361,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.59,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "施絜心",
     "index": "NYSE FactSet電池與儲能科技指數",
@@ -17004,10 +16372,6 @@
     "distribution": "無收益分配",
     "nav": 10.58,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 9.9
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.84
@@ -17099,8 +16463,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 18.01,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "洪珮甄",
     "index": "Solactive元宇宙指數",
@@ -17110,10 +16474,6 @@
     "distribution": "本基金成立日起滿九十日(含)後，經理公司應於收益評價日（即每年二月、五月、八月、十一月最後一個交易日)之本基金淨資產價值進行收益分配之評價。(收益分配標準請詳閱本基金公開說明書)",
     "nav": 18.01,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 17.39
-      },
       {
         "日期": "2026/11/26",
         "淨值": 17.39
@@ -17205,8 +16565,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 30.75,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "黃鈺民",
     "index": "臺灣指數公司臺灣全市場半導體精選30指數",
@@ -17234,10 +16594,6 @@
     "distribution": "本基金成立日起滿一百八十日(含)後，經理公司應於收益評價日（即每年三月、六月、九月、十二月最後一個日曆日)之本基金淨資產價值進行收益分配之評價。(收益分配標準請詳閱本基金公開說明書)",
     "nav": 30.85,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 30.3
-      },
       {
         "日期": "2026/11/26",
         "淨值": 31.11
@@ -17335,8 +16691,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 20.4,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富蘭克林華美證券投資信託股份有限公司",
     "manager": "江明鴻",
     "index": "臺灣指數公司特選Smart多因子指數 (簡稱「特選Smart多因子指數」)",
@@ -17364,10 +16720,6 @@
     "distribution": "季分配 (成立日起屆滿180日（含）後，於每季度之最後營業日進行收益分配之評價並決定應分配之收益金額，於每季度結束後之第四十五個營業日前(含)按季進行分配之。(收益分配標準請詳閱本基金公開說明書)",
     "nav": 20.39,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 20.54
-      },
       {
         "日期": "2026/11/26",
         "淨值": 21.19
@@ -17465,8 +16817,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.87,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐證券投資信託股份有限公司",
     "manager": "沈裕鈜",
     "index": "特選臺灣優選入息存股指數",
@@ -17494,10 +16846,6 @@
     "distribution": "雙月配；※本基金成立日起滿90日（含）後，經理公司作成收益分配決定後，於每年二月、四月、六月、八月、十月及十二月起四十五個營業日內分配收益予受益人",
     "nav": 15.89,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 16.48
-      },
       {
         "日期": "2026/11/26",
         "淨值": 16.68
@@ -17593,8 +16941,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.21,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "蘇筱婷",
     "index": "全球入息不動產與基礎建設指數",
@@ -17622,10 +16970,6 @@
     "distribution": "每季分配",
     "nav": 15.18,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 14.97
-      },
       {
         "日期": "2026/11/26",
         "淨值": 14.97
@@ -17719,8 +17063,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.37,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "楊庭杰",
     "index": "Solactive全球數位支付服務指數",
@@ -17744,10 +17088,6 @@
     "distribution": "每年收益分配",
     "nav": 29.37,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 29.48
-      },
       {
         "日期": "2026/11/26",
         "淨值": 29.48
@@ -17841,8 +17181,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 51.5,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "第一金證券投資信託股份有限公司",
     "manager": "曾萬勝",
     "index": "太空衛星指數",
@@ -17852,10 +17192,6 @@
     "distribution": "無",
     "nav": 51.53,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 44.82
-      },
       {
         "日期": "2026/11/26",
         "淨值": 44.82
@@ -17947,8 +17283,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 44.6,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐國際證券投資信託股份有限公司",
     "manager": "詹佳",
     "index": "洲際半導體指數 (ICE Semiconductor Index)",
@@ -17976,10 +17312,6 @@
     "distribution": "半年配(收益評價日為每年六月及十二月之最後一個日曆日)",
     "nav": 45.05,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 40.37
-      },
       {
         "日期": "2026/11/26",
         "淨值": 40.37
@@ -18073,8 +17405,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 25.72,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "韓聖弘",
     "index": "臺灣指數公司特選臺灣上市上櫃智慧50指數",
@@ -18102,10 +17434,6 @@
     "distribution": "季配（收益評價日為每年三月、六月、九月及十二月最後一個日曆日）",
     "nav": 25.64,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 26.05
-      },
       {
         "日期": "2026/11/26",
         "淨值": 26.85
@@ -18203,8 +17531,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 35.7,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐國際證券投資信託股份有限公司",
     "manager": "吳朋鴻",
     "index": "臺灣指數公司特選臺灣晶圓製造指數",
@@ -18232,10 +17560,6 @@
     "distribution": "每年1月31日及7月31日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。",
     "nav": 35.55,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 35.04
-      },
       {
         "日期": "2026/11/26",
         "淨值": 36.34
@@ -18333,8 +17657,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 27.9,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基證券投資信託股份有限公司",
     "manager": "李郁馨",
     "index": "臺灣指數公司特選臺灣上市上櫃多因子優選高股息30指數",
@@ -18362,10 +17686,6 @@
     "distribution": "季配（收益評價日為每年2月、5月、8月、11月最後日曆日）",
     "nav": 28.01,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 28.58
-      },
       {
         "日期": "2026/11/26",
         "淨值": 29.3
@@ -18463,8 +17783,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.02,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "李翰林",
     "index": "ICE FactSet全球品牌50指數",
@@ -18492,10 +17812,6 @@
     "distribution": "年配",
     "nav": 28.07,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 27.44
-      },
       {
         "日期": "2026/11/26",
         "淨值": 27.44
@@ -18589,8 +17905,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 22.88,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "張苡琤",
     "index": "NYSE FactSet特選金融及數據指數",
@@ -18614,10 +17930,6 @@
     "distribution": "年配息（收益評價日為每年十二月最後一個日曆）",
     "nav": 22.76,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 22.93
-      },
       {
         "日期": "2026/11/26",
         "淨值": 22.93
@@ -18711,8 +18023,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 27.71,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "大華銀證券投資信託股份有限公司",
     "manager": "郭修誠",
     "index": "臺灣指數公司特選臺灣上市上櫃優選股利高填息30指數",
@@ -18740,10 +18052,6 @@
     "distribution": "季配 （收益評價日為每年二月、五月、八月及十一月最後一個日曆日）",
     "nav": 27.76,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 29.46
-      },
       {
         "日期": "2026/11/26",
         "淨值": 30.28
@@ -18841,8 +18149,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.16,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "謝明志",
     "index": "臺灣指數公司特選臺灣上市上櫃精選高息指數",
@@ -18870,10 +18178,6 @@
     "distribution": "季配（收益評價日為每年二月、五月、八月及十一月最後一個日曆日）",
     "nav": 26.27,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 27.83
-      },
       {
         "日期": "2026/11/26",
         "淨值": 28.9
@@ -18971,8 +18275,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 22.01,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "陳婉寧",
     "index": "NYSE FactSet全球綠能ESG指數",
@@ -18992,10 +18296,6 @@
     "distribution": "年分配",
     "nav": 21.85,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 20.4
-      },
       {
         "日期": "2026/11/26",
         "淨值": 20.4
@@ -19087,8 +18387,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 19.8,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐國際證券投資信託股份有限公司",
     "manager": "吳朋鴻",
     "index": "臺灣指數公司特選臺灣產業龍頭存股等權重指數",
@@ -19116,10 +18416,6 @@
     "distribution": "每年2月、5月、8月及11月之最後一個日曆日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。",
     "nav": 19.91,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 19.78
-      },
       {
         "日期": "2026/11/26",
         "淨值": 20.43
@@ -19217,8 +18513,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 32.26,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "蘇鼎宇",
     "index": "MSCI台灣領袖50精選指數",
@@ -19246,10 +18542,6 @@
     "distribution": "每年3月、10月起第45個營業日前(含)進行分配。",
     "nav": 32.34,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 32.65
-      },
       {
         "日期": "2026/11/26",
         "淨值": 33.56
@@ -19347,8 +18639,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 31.99,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "邱郁茹",
     "index": "臺灣指數公司特選臺灣ESG低碳50指數",
@@ -19376,10 +18668,6 @@
     "distribution": "半年配（收益評價日為每年一月及七月最後一個日曆日）",
     "nav": 31.95,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 32.23
-      },
       {
         "日期": "2026/11/26",
         "淨值": 33.09
@@ -19477,8 +18765,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 31.94,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "吳允翔",
     "index": "標普500成長指數",
@@ -19488,10 +18776,6 @@
     "distribution": "不分配",
     "nav": 31.93,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 30.55
-      },
       {
         "日期": "2026/11/26",
         "淨值": 30.55
@@ -19583,8 +18867,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 25.25,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基證券投資信託股份有限公司",
     "manager": "李郁馨",
     "index": "彭博全球菁英55指數",
@@ -19612,10 +18896,6 @@
     "distribution": "年配（收益評價日為每年10月最後日曆日）",
     "nav": 25.34,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 26.15
-      },
       {
         "日期": "2026/11/26",
         "淨值": 26.15
@@ -19709,8 +18989,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.5,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "謝明志",
     "index": "臺灣指數公司特選臺灣上市上櫃半導體收益指數",
@@ -19738,10 +19018,6 @@
     "distribution": "季配（收益評價日為每年三月、六月、九月及十二月最後一個日曆日）",
     "nav": 28.46,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 27.46
-      },
       {
         "日期": "2026/11/26",
         "淨值": 28.45
@@ -19839,8 +19115,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 23.08,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "許忠成",
     "index": "臺灣指數公司特選臺灣上市上櫃科技優息指數",
@@ -19868,10 +19144,6 @@
     "distribution": "每月",
     "nav": 23.05,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 21.99
-      },
       {
         "日期": "2026/11/26",
         "淨值": 23
@@ -19967,8 +19239,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 21.39,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐證券投資信託股份有限公司",
     "manager": "林永祥",
     "index": "特選臺灣上市上櫃ESG低碳高息40指數",
@@ -19996,10 +19268,6 @@
     "distribution": "雙月配；※本基金成立日起滿一百二十日（含）後，經理公司作成收益分配決定後，於每年一月、三月、五月、七月、九月及十一月起四十五個營業日內分配收益予受益人。經理公司得裁量決定是否分配收益。",
     "nav": 21.4,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 19.78
-      },
       {
         "日期": "2026/11/26",
         "淨值": 20.32
@@ -20095,8 +19363,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.46,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐國際證券投資信託股份有限公司",
     "manager": "吳朋鴻",
     "index": "臺灣指數公司特選臺灣上市上櫃ESG永續高股息等權重指數",
@@ -20124,10 +19392,6 @@
     "distribution": "每年1月、4月、7月及10月之最後一個日曆日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。",
     "nav": 15.52,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 14.84
-      },
       {
         "日期": "2026/11/26",
         "淨值": 15.12
@@ -20225,8 +19489,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.08,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "張圭慧",
     "index": "臺灣指數公司特選臺灣上市上櫃優選成長高股息指數",
@@ -20254,10 +19518,6 @@
     "distribution": "月配息",
     "nav": 26.1,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 24.83
-      },
       {
         "日期": "2026/11/26",
         "淨值": 25.6
@@ -20353,8 +19613,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 43.11,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "林怡君",
     "index": "臺灣指數公司特選臺灣上市上櫃FactSet創新科技50指數",
@@ -20382,10 +19642,6 @@
     "distribution": "半年配；※本基金成立日起屆滿一百八十天後，經理公司以每年二月及八月最後一個日曆日為收益評價日，進行收益分配評價，並於收益評價日後四十五個營業日內分配收益予受益人。經理公司得依收益之情況自行決定每半年分配之金額，故每半年分配之金額並非一定相同。",
     "nav": 42.93,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 43.33
-      },
       {
         "日期": "2026/11/26",
         "淨值": 44.8
@@ -20483,8 +19739,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 19.22,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "黃鈺民",
     "index": "臺灣指數公司特選臺灣上市上櫃永續高息中小型股指數",
@@ -20512,10 +19768,6 @@
     "distribution": "每月之最後一個日曆日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。",
     "nav": 19.38,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 17.45
-      },
       {
         "日期": "2026/11/26",
         "淨值": 18.09
@@ -20611,8 +19863,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 23.02,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基證券投資信託股份有限公司",
     "manager": "李郁馨",
     "index": "臺灣指數公司特選臺灣上市上櫃優選多因子30指數",
@@ -20640,10 +19892,6 @@
     "distribution": "季配（收益評價日為每季最後日曆日）",
     "nav": 22.98,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 23.16
-      },
       {
         "日期": "2026/11/26",
         "淨值": 23.64
@@ -20741,8 +19989,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 20.44,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一證券投資信託股份有限公司",
     "manager": "林良一",
     "index": "臺灣指數公司特選臺灣上市上櫃高息動能指數",
@@ -20770,10 +20018,6 @@
     "distribution": "月配",
     "nav": 20.44,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 21.43
-      },
       {
         "日期": "2026/11/26",
         "淨值": 22.03
@@ -20871,8 +20115,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.4,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "邱鉦淵",
     "index": "臺灣指數公司特選臺灣價值高息指數",
@@ -20900,10 +20144,6 @@
     "distribution": "月配",
     "nav": 11.44,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.03
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.32
@@ -21001,8 +20241,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 21.77,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "葉松炫",
     "index": "NYSE Factset上游半導體指數",
@@ -21012,10 +20252,6 @@
     "distribution": "無",
     "nav": 21.8,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 21.72
-      },
       {
         "日期": "2026/11/26",
         "淨值": 21.72
@@ -21106,8 +20342,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 19.07,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐國際證券投資信託股份有限公司",
     "manager": "吳朋鴻",
     "index": "臺灣指數公司特選臺灣上市上櫃電子成長高息等權重指數",
@@ -21135,10 +20371,6 @@
     "distribution": "月配息",
     "nav": 19.11,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 16.92
-      },
       {
         "日期": "2026/11/26",
         "淨值": 17.44
@@ -21234,8 +20466,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 18.35,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "林怡君",
     "index": "臺灣指數公司特選臺灣上市上櫃FactSet臺灣趨勢動能高股息指數",
@@ -21263,10 +20495,6 @@
     "distribution": "月配；※本基金首次收益評價日為2024年6月30日，經理公司以每月最後日曆日為收益評價日，進行收益分配評價，並於收益評價日後四十五個營業日內分配收益予受益人。經理公司得依收益之情況自行決定每月分配之金額，故每月分配之金額並非一定相同。",
     "nav": 18.4,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 18.29
-      },
       {
         "日期": "2026/11/26",
         "淨值": 18.8
@@ -21364,8 +20592,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 14.58,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基證券投資信託股份有限公司",
     "manager": "王韻茹",
     "index": "彭博美國企業非投資等級1-5年Ba至B債券指數",
@@ -21393,10 +20621,6 @@
     "distribution": "月配",
     "nav": 14.58,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 14.57
-      },
       {
         "日期": "2026/11/26",
         "淨值": 14.57
@@ -21490,8 +20714,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.38,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "洪祥益",
     "index": "臺灣指數公司特選臺灣上市上櫃科技高息成長指數",
@@ -21519,10 +20743,6 @@
     "distribution": "月配息",
     "nav": 13.43,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12.7
-      },
       {
         "日期": "2026/11/26",
         "淨值": 13.24
@@ -21618,8 +20838,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 27.25,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "黃鈺民",
     "index": "臺灣指數公司特選臺灣上市上櫃IC設計動能指數",
@@ -21647,10 +20867,6 @@
     "distribution": "按每年三、六、九及十二月最後一個日曆日為收益評價日，依本基金淨資產價值進行收益分配之評價，並於收益分配評價日後45個營業日內分配。",
     "nav": 27.21,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 25.04
-      },
       {
         "日期": "2026/11/26",
         "淨值": 26.56
@@ -21748,8 +20964,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 19.55,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "劉昌祚",
     "index": "NYSE FactSet 日本護城河優勢龍頭企業指數",
@@ -21765,10 +20981,6 @@
     "distribution": "年配息",
     "nav": 19.56,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 19.14
-      },
       {
         "日期": "2026/11/26",
         "淨值": 19.07
@@ -21866,8 +21078,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.83,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "邱麒安",
     "index": "NYSE FactSet 日本半導體指數",
@@ -21887,10 +21099,6 @@
     "distribution": "年配息",
     "nav": 10.74,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 9.57
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.9
@@ -21984,8 +21192,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基證券投資信託股份有限公司",
     "manager": "莊禮菡",
     "index": "臺灣指數公司特選臺灣上市上櫃FactSet優選AI 50指數",
@@ -22013,10 +21221,6 @@
     "distribution": "月配（收益評價日為每月最後日曆日）",
     "nav": 14.01,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 13.12
-      },
       {
         "日期": "2026/11/26",
         "淨值": 13.78
@@ -22114,8 +21318,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.63,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "李忠泰",
     "index": "ICE 1-5年BB-B級成熟市場信用優息美元非投資等級債券指數",
@@ -22143,10 +21347,6 @@
     "distribution": "月配息",
     "nav": 9.59,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 9.67
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.67
@@ -22238,8 +21438,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.64,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "許家瑜",
     "index": "NYSE FactSet 日本半導體指數",
@@ -22249,10 +21449,6 @@
     "distribution": "年配",
     "nav": 13.54,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12.05
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.47
@@ -22344,8 +21540,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.45,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "許毓豪",
     "index": "日經高股息 50指數",
@@ -22373,10 +21569,6 @@
     "distribution": "季配息",
     "nav": 13.4,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 13.41
-      },
       {
         "日期": "2026/11/26",
         "淨值": 13.32
@@ -22470,8 +21662,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 22.29,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "張怡琳",
     "index": "NYSE FactSet全球航運龍頭息收指數",
@@ -22499,10 +21691,6 @@
     "distribution": "季配息",
     "nav": 22.33,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 20.9
-      },
       {
         "日期": "2026/11/26",
         "淨值": 20.9
@@ -22596,8 +21784,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 12.26,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富蘭克林華美證券投資信託股份有限公司",
     "manager": "江明鴻",
     "index": "ICE臺灣ESG高息指數",
@@ -22625,10 +21813,6 @@
     "distribution": "月配息",
     "nav": 12.35,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.83
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.08
@@ -22726,8 +21910,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 12.33,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "王惜安",
     "index": "臺灣指數公司特選臺灣上市上櫃AI優息動能指數",
@@ -22755,10 +21939,6 @@
     "distribution": "每月之最後一個日曆日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。",
     "nav": 12.43,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.14
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.69
@@ -22854,8 +22034,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 12.15,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "施絜心",
     "index": "NYSE全球特選高股息自由現金流指數",
@@ -22883,10 +22063,6 @@
     "distribution": "月配",
     "nav": 12.1,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12.16
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.16
@@ -22980,8 +22156,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.29,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "張苡琤",
     "index": "NYSE亞太高股息指數",
@@ -23009,10 +22185,6 @@
     "distribution": "月配",
     "nav": 13.23,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12.63
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.81
@@ -23104,8 +22276,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 24.63,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "李政剛",
     "index": "NYSE FactSet全球航太與防衛科技指數",
@@ -23115,10 +22287,6 @@
     "distribution": "每年11月當月底最後一個日曆日為收益分配評價日，進行收益分配評價計算",
     "nav": 24.67,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 21.5
-      },
       {
         "日期": "2026/11/26",
         "淨值": 21.5
@@ -23210,8 +22378,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 16.42,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "林怡君",
     "index": "彭博研發龍頭指數",
@@ -23231,10 +22399,6 @@
     "distribution": "年配息",
     "nav": 16.45,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 16.8
-      },
       {
         "日期": "2026/11/26",
         "淨值": 16.8
@@ -23328,8 +22492,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 22.25,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "張怡琳",
     "index": "彭博日本價值動能高息指數",
@@ -23357,10 +22521,6 @@
     "distribution": "季配息",
     "nav": 22.31,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 22.34
-      },
       {
         "日期": "2026/11/26",
         "淨值": 22.13
@@ -23458,8 +22618,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 12.82,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "張圭慧",
     "index": "美國納斯達克100指數",
@@ -23469,10 +22629,6 @@
     "distribution": "年配息(收益評價日為每年十月最後日曆日)",
     "nav": 12.83,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12
@@ -23564,8 +22720,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.86,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "張苡琤",
     "index": "Solactive 美國創新科技指數",
@@ -23581,10 +22737,6 @@
     "distribution": "年配息(收益評價日為每年七月最後日曆日)",
     "nav": 10.88,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 9.97
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.97
@@ -23678,8 +22830,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.77,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "林威宇",
     "index": "臺灣指數公司台灣上市上櫃旗艦動能50指數",
@@ -23707,10 +22859,6 @@
     "distribution": "本基金成立日起滿六十日(含)後，經理公司應於收益評價日（即每年二月、五月、八月、十一月最後一個交易日)之本基金淨資產價值進行收益分配之評價。",
     "nav": 15.83,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 15.61
-      },
       {
         "日期": "2026/11/26",
         "淨值": 16.34
@@ -23808,8 +22956,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 16.76,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "玉山證券投資信託股份有限公司",
     "manager": "蔡長琛",
     "index": "臺灣指數公司特選FactSet臺灣市值動能50指數",
@@ -23837,10 +22985,6 @@
     "distribution": "季配",
     "nav": 16.75,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 16.96
-      },
       {
         "日期": "2026/11/26",
         "淨值": 17.47
@@ -23938,8 +23082,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 18.29,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "聯邦證券投資信託股份有限公司",
     "manager": "周彥名",
     "index": "富時臺灣證券交易所臺灣50權重上限30%指數",
@@ -23963,10 +23107,6 @@
     "distribution": "每年3月31日及6月30日為收益分配評價日，進行收益分配評價計算，並於做成收益分配決定後於45個營業日內分配。",
     "nav": 18.21,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 18.55
-      },
       {
         "日期": "2026/11/26",
         "淨值": 19.15
@@ -24064,8 +23204,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 14.43,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "劉恆誌",
     "index": "NYSE FactSet美國電力基建息收指數",
@@ -24085,10 +23225,6 @@
     "distribution": "季配息",
     "nav": 14.44,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 13.69
-      },
       {
         "日期": "2026/11/26",
         "淨值": 13.69
@@ -24182,8 +23318,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 25.31,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "華南永昌證券投資信託股份有限公司",
     "manager": "蔣松原",
     "index": "臺灣指數公司特選臺灣護城河概念優選50指數",
@@ -24211,10 +23347,6 @@
     "distribution": "季配（每年1月、4月、7月及10月之最後一個日曆日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後45個營業日內分配。）",
     "nav": 25.25,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 25.51
-      },
       {
         "日期": "2026/11/26",
         "淨值": 26.12
@@ -24312,8 +23444,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.2,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "紀元豪",
     "index": "S&P TIP臺灣淨零轉型ESG 50指數",
@@ -24337,10 +23469,6 @@
     "distribution": "本基金成立日起滿六十日(含)後，經理公司做成收益分配決定後，於每年二月、五月、八月及十一月結束後之第四十五個營業日前(含)進行收益分配",
     "nav": 15.24,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 15.24
-      },
       {
         "日期": "2026/11/26",
         "淨值": 15.49
@@ -24438,8 +23566,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 16.22,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "游景德",
     "index": "臺灣證券交易所發行量加權股價報酬指數",
@@ -24467,10 +23595,6 @@
     "distribution": "季配息",
     "nav": 16.23,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 16.86
-      },
       {
         "日期": "2026/11/26",
         "淨值": 17.88
@@ -24568,8 +23692,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 20.54,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "玉山證券投資信託股份有限公司",
     "manager": "蔡長琛",
     "index": "標普全球100指數",
@@ -24579,10 +23703,6 @@
     "distribution": "年配",
     "nav": 20.57,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 20.36
-      },
       {
         "日期": "2026/11/26",
         "淨值": 20.36
@@ -24674,8 +23794,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.05,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一證券投資信託股份有限公司",
     "manager": "吳湘菱",
     "index": "NYSE美國50指數",
@@ -24685,10 +23805,6 @@
     "distribution": "半年",
     "nav": 13.05,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12.58
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.58
@@ -24780,8 +23896,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 12.64,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "張怡琳",
     "index": "東證股價總報酬指數",
@@ -24791,10 +23907,6 @@
     "distribution": "無",
     "nav": 12.66,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12.34
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.29
@@ -24889,8 +24001,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.11,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "貝萊德證券投資信託股份有限公司",
     "manager": "楊貽甯",
     "index": "標普500卓越50指數",
@@ -24900,10 +24012,6 @@
     "distribution": "半年",
     "nav": 11.1,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 10.78
-      },
       {
         "日期": "2026/11/26",
         "淨值": 10.78
@@ -24995,8 +24103,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.05,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基證券投資信託股份有限公司",
     "manager": "葉菀婷",
     "index": "臺灣指數公司特選臺灣TOP 50指數",
@@ -25006,10 +24114,6 @@
     "distribution": "不分配收益",
     "nav": 13.03,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 13.32
-      },
       {
         "日期": "2026/11/26",
         "淨值": 13.63
@@ -25105,13 +24209,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.74,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰證券投資信託股份有限公司",
     "manager": "游凱卉",
     "index": "東証REIT總報酬指數",
     "type": "國外股票ETF",
-    "aum": "16.7 億元",
+    "aum": "17.1 億元",
     "dividends": [
       {
         "發放日": "2026-12-22",
@@ -25122,10 +24226,6 @@
     "distribution": "半年配",
     "nav": 8.74,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.9
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.45
@@ -25223,21 +24323,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 18.85,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "華南永昌證券投資信託股份有限公司",
     "manager": "蔣松原",
     "index": "NASDAQ 100 科技市值加權指數",
     "type": "國外股票ETF",
-    "aum": "7.9 億元",
+    "aum": "7.8 億元",
     "expense": "管理費 0.30%；保管費 0.17%",
     "distribution": "無",
     "nav": 18.99,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 17.79
-      },
       {
         "日期": "2026/11/26",
         "淨值": 17.79
@@ -25329,21 +24425,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.77,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "陳雯卿",
     "index": "NYSE TIP 數據中心及電力指數",
     "type": "國外股票ETF",
-    "aum": "53.0 億元",
+    "aum": "52.9 億元",
     "expense": "管理費 按基金淨資產價值每年 0.65%；保管費 按基金淨資產價值每年依下列費率逐日累計計算：；新臺幣 100 億元(含)以下時： 0.15%；逾新臺幣 100 億元(不含)時：0.12%",
     "distribution": "年配息(收益評價日為每年十一月最後日曆日)",
     "nav": 9.79,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.57
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.57
@@ -25435,13 +24527,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 19.5,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一證券投資信託股份有限公司",
     "manager": "陳釧瑤",
     "index": "臺灣證券交易所發行量加權股價報酬指數",
     "type": "主動式ETF",
-    "aum": "2,554.7 億元",
+    "aum": "2,355.3 億元",
     "dividends": [
       {
         "發放日": "2027-01-11",
@@ -25464,10 +24556,6 @@
     "distribution": "季配息",
     "nav": 19.49,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 20.74
-      },
       {
         "日期": "2026/11/26",
         "淨值": 21.8
@@ -25565,13 +24653,13 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.03,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基證券投資信託股份有限公司",
     "manager": "張意聆",
     "index": "臺灣指數公司 ICE雙核債股平衡指數",
     "type": "多資產ETF",
-    "aum": "30.2 億元",
+    "aum": "29.9 億元",
     "dividends": [
       {
         "發放日": "2027-01-13",
@@ -25594,10 +24682,6 @@
     "distribution": "月配（收益評價日為每月最後日曆日）",
     "nav": 10.93,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.16
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.16
@@ -25689,21 +24773,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.66,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "方雅婷",
     "index": "納斯達克100增強成長指數",
     "type": "國外股票ETF",
-    "aum": "90.4 億元",
+    "aum": "90.0 億元",
     "expense": "管理費 100億元(含)以下：0.30%；100億元(不含)以上 ~ 300億元(含)以下：0.25%；超過300億元(不含)：0.20%；保管費 50億元(含)以下：0.11%；50億元(不含)以上 ~ 100億元(含)以下：0.10%；100億元(不含)以上 ~ 200億元(含)以下：0.08%；超過200億元(不含)：0.06%",
     "distribution": "每年12月當月底最後一個日曆日為收益分配評價日，進行收益分配評價計算",
     "nav": 9.68,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.67
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.67
@@ -25795,21 +24875,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.01,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "張怡琳",
     "index": "NYSE TIP全球稀土與關鍵資源指數",
     "type": "國外股票ETF",
-    "aum": "62.5 億元",
+    "aum": "64.2 億元",
     "expense": "管理費 按本基金淨資產價值每年0.9%之比率計算；保管費 按本基金淨資產價值每年0.2%之比率計算",
     "distribution": "無",
     "nav": 11.09,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 10.12
-      },
       {
         "日期": "2026/11/26",
         "淨值": 10.12
@@ -25901,21 +24977,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.46,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "李晉含",
     "index": "Solactive 美國科技巨頭指數",
     "type": "國外股票ETF",
-    "aum": "42.3 億元",
+    "aum": "42.0 億元",
     "expense": "管理費 0.80%；保管費 50億(含)以下：0.12% ；50億~100億(含)以下：0.1% ；100億以上，0.06%",
     "distribution": "每季",
     "nav": 9.48,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.88
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.88
@@ -26007,21 +25079,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.89,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "貝萊德證券投資信託股份有限公司",
     "manager": "楊貽甯",
     "index": "標普TIP世界股票指數",
     "type": "國外股票ETF",
-    "aum": "96.8 億元",
+    "aum": "99.2 億元",
     "expense": "管理費 150億元以下(含)：0.45%；超過150億元：0.40%；保管費 50億元以下(含)：0.15%；超過50億元至100億元(含)：0.12%；超過100億元：0.10%",
     "distribution": "不分配",
     "nav": 9.85,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 9.62
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.62
@@ -26113,21 +25181,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.68,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "玉山證券投資信託股份有限公司",
     "manager": "楊立楷",
     "index": "NYSE TIP未來全球算力及太空基礎建設指數",
     "type": "國外股票ETF",
-    "aum": "21.1 億元",
+    "aum": "21.0 億元",
     "expense": "管理費 0.80%；保管費 100億元以下(含)：0.21%；100億元以上：0.18%",
     "distribution": "季配",
     "nav": 9.62,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.68
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.68
@@ -26219,21 +25283,17 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 6.05,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "葉松炫",
     "index": "NYSE TIP 台日韓 PCB 指數",
     "type": "國外股票ETF",
-    "aum": "115.0 億元",
+    "aum": "104.4 億元",
     "expense": "管理費 按基金淨資產價值每年 0.75%；保管費 按基金淨資產價值每年 0.1%之比率，逐日累計計算",
     "distribution": "不分配收益",
     "nav": 5.93,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 6.23
-      },
       {
         "日期": "2026/11/26",
         "淨值": 6.63
@@ -26325,8 +25385,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.43,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "大華銀證券投資信託股份有限公司",
     "manager": "郭修誠",
     "index": "KOSPI 50指數",
@@ -26336,10 +25396,6 @@
     "distribution": "半年配（收益評價日為每年六月及十二月最後一個日曆日）",
     "nav": 8.34,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 7.45
-      },
       {
         "日期": "2026/11/26",
         "淨值": 7.48
@@ -26431,8 +25487,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.38,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "陳沅易",
     "type": "主動式ETF",
@@ -26459,10 +25515,6 @@
     "distribution": "季配息",
     "nav": 15.34,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 14.95
-      },
       {
         "日期": "2026/11/26",
         "淨值": 15.88
@@ -26560,8 +25612,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.56,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "黃詩紋",
     "type": "主動式ETF",
@@ -26588,10 +25640,6 @@
     "distribution": "本基金成立日起滿六十日(含)後，經理公司做成收益分配決定後，於每月結束後之第四十五個營業日前(含)進行收益分配。",
     "nav": 9.57,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 9.68
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.68
@@ -26683,8 +25731,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 12.74,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐國際證券投資信託股份有限公司",
     "manager": "陳彥諦",
     "index": "臺灣指數公司彭博台美動能多資產平衡指數",
@@ -26700,10 +25748,6 @@
     "distribution": "半年配息，收益評價日即每年二月及八月最後一個日曆日",
     "nav": 12.73,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12.39
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.39
@@ -26797,8 +25841,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.01,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "施絜心",
     "index": "標普金屬及礦業精選行業指數",
@@ -26858,8 +25902,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.04,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富蘭克林華美證券投資信託股份有限公司",
     "manager": "江明鴻",
     "index": "Solactive 核心AI電力算力科技指數",
@@ -26869,10 +25913,6 @@
     "distribution": "無",
     "nav": 9.05,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.45
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.45
@@ -26963,8 +26003,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.52,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐國際證券投資信託股份有限公司",
     "manager": "吳朋鴻",
     "index": "NYSE TIP美國黃金礦業指數",
@@ -26974,10 +26014,6 @@
     "distribution": "半年配(收益評價日為每年三月及九月最後一個日曆日)",
     "nav": 9.48,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.99
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.99
@@ -27069,8 +26105,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.33,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "林亮妤",
     "index": "NYSE TIP 韓國科技30指數",
@@ -27080,10 +26116,6 @@
     "distribution": "半年配",
     "nav": 10.3,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 9.3
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.34
@@ -27179,8 +26211,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.15,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "貝萊德證券投資信託股份有限公司",
     "manager": "楊貽甯",
     "index": "富時TIP世界黃金指數",
@@ -27276,8 +26308,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.13,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "貝萊德證券投資信託股份有限公司",
     "manager": "楊貽甯",
     "index": "富時TIP世界礦業指數",
@@ -27372,7 +26404,7 @@
     "date": "2026-12-23",
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "manager": "蔣松原",
     "index": "彭博TIP全球娛樂科技優選指數",
     "type": "國外成分證券指數股票型基金",
@@ -27392,7 +26424,7 @@
     ],
     "premium": "-2.58%",
     "price": 10.0,
-    "priceFetchedAt": "2026-12-25"
+    "priceFetchedAt": "2026-12-26"
   },
   {
     "code": "00983A",
@@ -27401,8 +26433,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.73,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "唐祖蔭、王建武",
     "type": "主動式ETF",
@@ -27411,10 +26443,6 @@
     "distribution": "年配息",
     "nav": 11.75,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 10.55
-      },
       {
         "日期": "2026/11/26",
         "淨值": 10.55
@@ -27506,8 +26534,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.85,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦證券投資信託股份有限公司",
     "manager": "游陳達",
     "type": "主動式ETF",
@@ -27534,10 +26562,6 @@
     "distribution": "本基金成立日起滿六十日(含)後，經理公司做成收益分配決定後，於每月結束後之第四十五個營業日前(含)進行收益分配",
     "nav": 9.87,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 9.93
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.93
@@ -27629,8 +26653,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.57,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "安聯證券投資信託股份有限公司",
     "manager": "廖本隆",
     "type": "主動式ETF",
@@ -27758,8 +26782,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.64,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "聯博證券投資信託股份有限公司",
     "manager": "陳俊憲",
     "type": "主動式ETF",
@@ -27881,8 +26905,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 16.42,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "林浩詳",
     "index": "富時臺灣證券交易所臺灣50報酬指數",
@@ -27898,10 +26922,6 @@
     "distribution": "半年配",
     "nav": 16.42,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 16.06
-      },
       {
         "日期": "2026/11/26",
         "淨值": 16.97
@@ -27999,8 +27019,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.41,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "呂汶芳",
     "index": "ICE ESG 0-5年期BBB級成熟市場大型美元公司債指數",
@@ -28028,10 +27048,6 @@
     "distribution": "月配息",
     "nav": 10.39,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 10.48
-      },
       {
         "日期": "2026/11/26",
         "淨值": 10.48
@@ -28123,8 +27139,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.19,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "蘇聖峰",
     "type": "主動式ETF",
@@ -28133,10 +27149,6 @@
     "distribution": "每年十月三十一日為收益分配評價日，進行收益分配評價計算，並於收益分配評價日後35個營業日內分配。",
     "nav": 13.2,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 12.04
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.04
@@ -28228,8 +27240,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.56,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新證券投資信託股份有限公司",
     "manager": "魏永祥",
     "type": "主動式ETF",
@@ -28238,10 +27250,6 @@
     "distribution": "本基金成立日起屆滿一年（含）後，經理公司應依收益評價日（即每年十月三十一日)之本基金淨資產價值進行當年度收益分配之評價，據以作為收益分配期前公告之依據。",
     "nav": 10.55,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.16
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.91
@@ -28337,8 +27345,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.49,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一證券投資信託股份有限公司",
     "manager": "陳意婷",
     "type": "主動式ETF",
@@ -28347,10 +27355,6 @@
     "distribution": "年配息",
     "nav": 13.37,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.82
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.82
@@ -28442,8 +27446,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 16.18,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "摩根證券投資信託股份有限公司",
     "manager": "蓋欣聖",
     "type": "主動式ETF",
@@ -28452,10 +27456,6 @@
     "distribution": "季分配（成立日起屆滿120日(含)後，於每季度底之倒數第三個營業日為收益評價日，並於收益評價日後45個營業日內（含）分配收益予受益人。經理公司得依可分配收益之情況自行決定每季分配之金額或不分配。）",
     "nav": 16.12,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 14.6
-      },
       {
         "日期": "2026/11/26",
         "淨值": 14.6
@@ -28547,8 +27547,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.6,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大證券投資信託股份有限公司",
     "manager": "吳昭豪",
     "type": "主動式ETF",
@@ -28557,10 +27557,6 @@
     "distribution": "無",
     "nav": 13.6,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.95
-      },
       {
         "日期": "2026/11/26",
         "淨值": 11.95
@@ -28651,8 +27647,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.78,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華證券投資信託股份有限公司",
     "manager": "呂宏宇",
     "index": "臺灣證券交易所發行量加權股價報酬指數",
@@ -28668,10 +27664,6 @@
     "distribution": "半年配",
     "nav": 10.75,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.77
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.4
@@ -28769,8 +27761,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.1,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "貝萊德證券投資信託股份有限公司",
     "manager": "楊貽甯",
     "index": "ICE TIP 10年期以上A級成熟市場美元公司債指數",
@@ -28794,10 +27786,6 @@
     "distribution": "月配",
     "nav": 15.08,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 15.29
-      },
       {
         "日期": "2026/11/26",
         "淨值": 15.29
@@ -28889,8 +27877,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.1,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "陳朝政",
     "type": "主動式ETF",
@@ -28909,14 +27897,6 @@
     "distribution": "季配息",
     "nav": 11.09,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 12.22
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.71
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.59
@@ -29014,8 +27994,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.62,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "安聯證券投資信託股份有限公司",
     "manager": "郭勁甫",
     "index": "臺灣證券交易所發行量加權股價指數",
@@ -29025,10 +28005,6 @@
     "distribution": "年度配息",
     "nav": 8.59,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.76
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.32
@@ -29124,8 +28100,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.94,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "第一金證券投資信託股份有限公司",
     "manager": "張正中",
     "index": "富時臺灣證券交易所臺灣50指數",
@@ -29145,10 +28121,6 @@
     "distribution": "季分配",
     "nav": 10.93,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.51
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.1
@@ -29246,8 +28218,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.1,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中國信託證券投資信託股份有限公司",
     "manager": "林奕邦",
     "type": "主動式ETF",
@@ -29266,14 +28238,6 @@
     "distribution": "季配息",
     "nav": 11.14,
     "navHistory": [
-      {
-        "日期": "2026/11/24",
-        "淨值": 11.94
-      },
-      {
-        "日期": "2026/11/25",
-        "淨值": 11.41
-      },
       {
         "日期": "2026/11/26",
         "淨值": 12.11
@@ -29371,8 +28335,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.65,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐國際證券投資信託股份有限公司",
     "manager": "王仲良",
     "type": "主動式ETF",
@@ -29387,10 +28351,6 @@
     "distribution": "季配息",
     "nav": 8.6,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.96
-      },
       {
         "日期": "2026/11/26",
         "淨值": 9.5
@@ -29488,8 +28448,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.44,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益證券投資信託股份有限公司",
     "manager": "吳承恕",
     "type": "主動式ETF",
@@ -29504,10 +28464,6 @@
     "distribution": "季配息",
     "nav": 9.46,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.44
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.44
@@ -29601,8 +28557,8 @@
     "market": "上市",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 7.9,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村證券投資信託股份有限公司",
     "manager": "游景德",
     "type": "主動式ETF",
@@ -29621,10 +28577,6 @@
     "distribution": "季配息",
     "nav": 7.9,
     "navHistory": [
-      {
-        "日期": "2026/11/25",
-        "淨值": 8.1
-      },
       {
         "日期": "2026/11/26",
         "淨值": 8.51
@@ -29722,8 +28674,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.81,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一投信",
     "manager": "郭智偉",
     "type": "國外成分股ETF",
@@ -29860,8 +28812,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.9,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "曾逸江",
     "index": "櫃買富櫃五十指數",
@@ -30020,8 +28972,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.29,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "周宜縉",
     "index": "ICE美國政府20+年期債券指數",
@@ -30180,8 +29132,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 27.27,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "陳思翰",
     "index": "彭博20年期(以上)美國公債指數",
@@ -30340,8 +29292,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.0,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "陳思翰",
     "index": "彭博20年期(以上)美國公債指數",
@@ -30479,8 +29431,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 43.34,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "黎邕墉",
     "index": "富時美國政府債券1-3年期指數",
@@ -30639,8 +29591,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 35.6,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "黎邕墉",
     "index": "富時美國政府債券7-10年期指數",
@@ -30799,8 +29751,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.61,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "王素珍",
     "index": "富時美國政府債券20年期以上指數",
@@ -30959,8 +29911,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 35.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "周宜縉",
     "index": "ICE美國政府7-10年期債券指數",
@@ -31119,8 +30071,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 32.31,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "李怡婷",
     "index": "ICE美國政府1-3年期債券指數",
@@ -31279,8 +30231,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 32.23,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "周宜縉",
     "index": "彭博美國20+年期BBB公司債流動性指數",
@@ -31439,8 +30391,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 34.19,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "曾盈甄",
     "index": "ICE BofA 15年期以上美元電信業公司債指數",
@@ -31599,8 +30551,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "曾盈甄",
     "index": "ICE BofA 15年期以上美元科技業公司債指數",
@@ -31759,8 +30711,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 33.06,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "謝明志",
     "index": "ICE BofA 10年期以上美元金融債指數",
@@ -31919,8 +30871,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 34.16,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "李育齡",
     "index": "彭博10年期以上BBB 美元息收公司債(中國除外)指數",
@@ -32079,8 +31031,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 32.06,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "洪慧珊",
     "index": "彭博新興市場5 年期以上美元息收投資等級債(中國除外)指數",
@@ -32239,8 +31191,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 39.89,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "李育齡",
     "index": "彭博優選短期美元高收債(中國除外)指數",
@@ -32399,8 +31351,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.36,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "黃鈺民",
     "index": "摩根大通新興市場投資等級債核心指數",
@@ -32559,8 +31511,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 37.22,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "黎邕墉",
     "index": "彭博10年期以上BBB美元息收公司債(中國除外)指數",
@@ -32717,8 +31669,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 37.43,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "黎邕墉",
     "index": "彭博優選1-5年非投資等級(中國除外)債券指數",
@@ -32875,8 +31827,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 35.08,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "王素珍",
     "index": "彭博美元公司債A等級9-35年發行人3%限制指數",
@@ -33035,8 +31987,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 30.49,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "劉書銘",
     "index": "彭博新興市場10年期以上BBB美元主權債及類主權債國家15%上限指數",
@@ -33195,8 +32147,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 31.55,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "王韻茹",
     "index": "彭博10年期以上美元科技業公司債券指數",
@@ -33355,8 +32307,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 30.47,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "陳柏彰",
     "index": "彭博美國20+年期AAA-A公司債流動性指數",
@@ -33515,8 +32467,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 31.76,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "曾盈甄",
     "index": "ICE 15年期以上高評等公司債指數",
@@ -33675,8 +32627,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 32.15,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "李鈺涵",
     "index": "ICE 15年期以上公用事業公司債指數",
@@ -33835,8 +32787,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.6,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "謝明志",
     "index": "ICE 15年期以上新興市場主權債指數",
@@ -33996,7 +32948,7 @@
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 50.85,
     "priceFetchedAt": "2026-12-23",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "復華投信",
     "manager": "劉昌祚",
     "index": "彭博15年期以上美元能源業公司債券指數",
@@ -34156,7 +33108,7 @@
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 53.8,
     "priceFetchedAt": "2026-12-23",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "復華投信",
     "manager": "廖崇文",
     "index": "彭博15年期以上美元製藥業公司債券指數",
@@ -34315,8 +33267,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 51.2,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華投信",
     "manager": "許忠成",
     "index": "彭博新興市場美元精選信用債券指數",
@@ -34475,8 +33427,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 33.62,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "洪慧珊",
     "index": "彭博10年期以上高評等流動性美元公司債指數",
@@ -34635,8 +33587,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 27.22,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "李鈺涵",
     "index": "ICE 25年期以上美國政府債券指數",
@@ -34795,8 +33747,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 48.65,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華投信",
     "manager": "廖崇文",
     "index": "彭博20年期(以上)美國公債指數",
@@ -34955,8 +33907,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 32.94,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "張 王黎 尹",
     "index": "彭博10年期以上高評級美元公司債指數",
@@ -35113,8 +34065,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 35.09,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "張 王黎 尹",
     "index": "彭博10年期以上優先順位金融債指數",
@@ -35271,8 +34223,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 31.61,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "李暢",
     "index": "彭博15年期以上AAA至A級美元公司債精選指數",
@@ -35429,8 +34381,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 33.31,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "王韻茹",
     "index": "彭博20年期以上美元金融債券指數",
@@ -35587,8 +34539,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 27.48,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "劉書銘",
     "index": "彭博25年期以上美國公債指數",
@@ -35747,8 +34699,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 37.04,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "洪慧珊",
     "index": "彭博7-10年美元金融債精選指數",
@@ -35907,8 +34859,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.75,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "李育齡",
     "index": "彭博15年期以上科技業美元公司債精選指數",
@@ -36067,8 +35019,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.83,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "李育齡",
     "index": "彭博15年期以上公用事業美元公司債精選指數",
@@ -36227,8 +35179,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 34.49,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "黎邕墉",
     "index": "富時全球銀行產業10年以上美元投等債指數",
@@ -36387,8 +35339,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 32.2,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "李怡婷",
     "index": "富時世界美元計價10年期以上投資級銀行債券指數",
@@ -36547,8 +35499,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 31.99,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "陳柏彰",
     "index": "富時世界美元計價10年期以上投資級醫療保健債券指數",
@@ -36707,8 +35659,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.75,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "李怡婷",
     "index": "富時世界美元計價10年期以上投資級公共事業電能債券指數",
@@ -36867,8 +35819,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 46.84,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華投信",
     "manager": "曹君龍",
     "index": "彭博20年期以上美元A3級以上公司債流動性指數",
@@ -37027,8 +35979,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 58.35,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華投信",
     "manager": "許忠成",
     "index": "彭博1至5年期美元特選信用債券指數",
@@ -37187,8 +36139,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 30.85,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "謝明志",
     "index": "ICE 15年期以上A級成熟市場大型美元公司債指數",
@@ -37347,8 +36299,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.37,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "張 王黎 尹",
     "index": "彭博20年期(以上)美國公債指數",
@@ -37507,8 +36459,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.06,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "洪慧珊",
     "index": "彭博15年期以上醫療保健業美元公司債精選指數",
@@ -37667,8 +36619,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 33.54,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "第一金投信",
     "manager": "曾萬勝",
     "index": "彭博美國10年期以上金融債券指數",
@@ -37827,8 +36779,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 27.91,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐投信",
     "manager": "林永祥",
     "index": "ICE 10年期以上美元A級公司債券指數",
@@ -37986,7 +36938,7 @@
     "date": "2019-06-13",
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
-    "asOf": "2026-12-25"
+    "asOf": "2026-12-26"
   },
   {
     "code": "00840B",
@@ -37995,8 +36947,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.05,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "李暢",
     "index": "彭博15年期以上美元投資等級精選公司債券指數",
@@ -38153,8 +37105,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 27.68,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "張意聆",
     "index": "ICE 20年期以上AAA至AA級大型美元公司債券指數",
@@ -38313,8 +37265,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.32,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "黃鈺民",
     "index": "彭博美元銀行債15年期以上指數",
@@ -38473,8 +37425,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 30.72,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "黃鈺民",
     "index": "ICE美林15年期以上美元金融債指數",
@@ -38633,8 +37585,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 32.76,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "王素珍",
     "index": "富時中國以外新興市場美元5年以上投資等級債券指數",
@@ -38793,8 +37745,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 35.52,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "王素珍",
     "index": "彭博歐洲區美元7-15年期銀行債指數",
@@ -38953,8 +37905,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 33.31,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "林施緯",
     "index": "彭博新興亞洲(不含中國)美元精選綜合債券指數",
@@ -39113,8 +38065,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 38.7,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "辛忠駿",
     "index": "ICE新興市場0-5年期美元政府債券指數",
@@ -39273,8 +38225,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.97,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一投信",
     "manager": "許雅惠",
     "index": "彭博10年期以上Aa至A級美元優質公司債券指數",
@@ -39433,8 +38385,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 38.76,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐投信",
     "manager": "戴毓廷",
     "index": "ICE 1-3年期美國公債指數",
@@ -39593,8 +38545,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 22.7,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐投信",
     "manager": "林永祥",
     "index": "ICE 20年期以上美國公債指數",
@@ -39753,8 +38705,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 35.8,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐投信",
     "manager": "陳沛瑩",
     "index": "STOXX美國500股票指數",
@@ -39913,8 +38865,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 42.16,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "李鈺涵",
     "index": "ICE BofAML 0-1年期美國政府公債指數",
@@ -40073,8 +39025,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 39.01,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "曾盈甄",
     "index": "ICE 1-5年期成熟市場超大型美元公司債指數",
@@ -40233,8 +39185,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 30.48,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "尤詩敏",
     "index": "彭博20年期以上BBB級美元公司債券指數",
@@ -40393,8 +39345,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 30.64,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "高&#24742;庭",
     "index": "彭博 10 年期以上電信業美元公司債券指數",
@@ -40553,8 +39505,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 47.96,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "蔡欣翰",
     "index": "ICE美國政府0至1年期債券指數",
@@ -40713,8 +39665,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 29.56,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "黃鈺民",
     "index": "ICE美林15年期(以上)A-BBB美元電信債指數",
@@ -40874,7 +39826,7 @@
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 26.96,
     "priceFetchedAt": "2026-12-21",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "周宜縉",
     "index": "ICE 新興市場15年期以上美元主權債券指數",
@@ -41033,8 +39985,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 22.22,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華投信",
     "manager": "吳允翔",
     "index": "中証5G通信主題指數",
@@ -41172,8 +40124,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 28.24,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "辛忠駿",
     "index": "ICE 15年期以上新興市場美元主權低碳債券指數",
@@ -41332,8 +40284,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 49.39,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐投信",
     "manager": "林永祥",
     "index": "美國科技股票指數",
@@ -41471,8 +40423,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 12.22,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐投信",
     "manager": "林永祥",
     "index": "中証科技50 指數",
@@ -41610,8 +40562,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 25.45,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐投信",
     "manager": "蔡長琛",
     "index": "富時台灣ESG 優質指數",
@@ -41770,8 +40722,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 31.18,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "劉書銘",
     "index": "彭博MSCI 15年以上美元BBB級ESG永續公司債券指數",
@@ -41928,8 +40880,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 21.17,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "張圭慧",
     "index": "臺灣指數公司特選上櫃 ESG 30 指數",
@@ -42088,8 +41040,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.3,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一投信",
     "manager": "許雅惠",
     "index": "彭博20年期以上美國公債指數",
@@ -42248,8 +41200,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.68,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "陳韻竹",
     "index": "彭博10年以上美元金融債券指數",
@@ -42406,8 +41358,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 14.27,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "曾盈甄",
     "index": "ICE ESG 20年期以上BBB級成熟市場大型美元公司債指數",
@@ -42564,8 +41516,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.94,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "王惜安",
     "index": "彭博美國20年期以上A級公司債券指數",
@@ -42722,8 +41674,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.19,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "張 王黎 尹",
     "index": "ICE 15年期以上已開發市場投資級優化收益ESG美元公司債券指數",
@@ -42880,8 +41832,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.89,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "李暢",
     "index": "彭博全球美元A級公司債券指數",
@@ -43038,8 +41990,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 14.9,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "辛忠駿",
     "index": "NYSE FactSet 日本商社及批發指數",
@@ -43183,8 +42135,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.05,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "兆豐投信",
     "manager": "陳彥諦",
     "index": "ICE 20年期以上美國企業優選投資級公司債指數",
@@ -43341,8 +42293,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.03,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "永豐投信",
     "manager": "林永祥",
     "index": "ICE 15年期以上投資等級美元銀行債ESG指數",
@@ -43499,8 +42451,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.07,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "大華銀投信",
     "manager": "郭修誠",
     "index": "ICE15年期以上BBB級大型美元公司債券指數",
@@ -43657,8 +42609,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.56,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一投信",
     "manager": "陳意雯",
     "index": "彭博MSCI全球成熟市場15年以上美元BBB級永續ESG動能加權公司債指數",
@@ -43815,8 +42767,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.06,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "李怡婷",
     "index": "彭博優息 10 年期以上美國政府債券指數",
@@ -43973,8 +42925,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.03,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "陳柏彰",
     "index": "ICE優息10年期以上已開發市場投資級美元公司債券指數",
@@ -44131,8 +43083,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.19,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "元大投信",
     "manager": "周宜縉",
     "index": "彭博零息25年期以上美國政府債券指數",
@@ -44270,8 +43222,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.02,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "劉恆誌",
     "index": "ICE 20年期以上BBB美元公司債優選收益率指數",
@@ -44428,8 +43380,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 13.24,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "王惜安",
     "index": "標普500指數",
@@ -44574,8 +43526,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.11,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "王惜安",
     "index": "科技精選行業指數",
@@ -44720,8 +43672,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.17,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "黃鈺民",
     "index": "富時10年期以上特選全球美元投資等級公司債券指數",
@@ -44878,8 +43830,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 19.46,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "聯博投信",
     "manager": "陳俊憲",
     "index": "無",
@@ -45036,8 +43988,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.33,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "凱基投信",
     "manager": "張意聆",
     "index": "NYSE TPEx美國Top股債平衡指數",
@@ -45181,8 +44133,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.33,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富邦投信",
     "manager": "蘇筱婷",
     "index": "標普500指數",
@@ -45333,8 +44285,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 11.05,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "大華銀投信",
     "manager": "郭修誠",
     "index": "彭博TPEx Magnificent 7 Plus 美國大型科技指數",
@@ -45472,8 +44424,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "第一金投信",
     "manager": "王心妤",
     "index": "彭博優選美元非投資等級1-5年BB至B債券指數",
@@ -45630,8 +44582,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.09,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "中信投信",
     "manager": "陳昱彰",
     "index": "無",
@@ -45788,8 +44740,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 8.01,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "華南永昌投信",
     "manager": "蔣松原",
     "index": "彭博TPEx全球未來金融優選30指數",
@@ -45927,8 +44879,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 10.4,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "群益投信",
     "manager": "謝明志",
     "index": "標普 500 指數",
@@ -46073,8 +45025,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.11,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "聯邦投信",
     "manager": "周彥名",
     "index": "彭博TPEx美國金融創新指數",
@@ -46212,8 +45164,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.52,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "富蘭克林華美",
     "manager": "林怡雯",
     "index": "ICE 20年期以上BBB級成熟市場美元公司債指數",
@@ -46370,8 +45322,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.4,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "大華銀投信",
     "manager": "郭修誠",
     "index": "ICE 優化票息20年期以上美國公債指數",
@@ -46528,8 +45480,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "大華銀投信",
     "manager": "賴昱廷",
     "index": "ICE優化收益15年期以上A級美國已開發市場公司債券指數",
@@ -46686,8 +45638,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.89,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "貝萊德投信",
     "manager": "游忠憲",
     "index": "無",
@@ -46844,8 +45796,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 14.2,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華投信",
     "manager": "黃媛君",
     "index": "無",
@@ -47002,8 +45954,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.52,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "野村投信",
     "manager": "林亮妤",
     "index": "ICE TPEx 澳洲10年期以上主權及類主權債券指數",
@@ -47154,8 +46106,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.89,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "統一投信",
     "manager": "葉尚鑫",
     "index": "ICE美國政府20+年期債券指數",
@@ -47293,8 +46245,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 18.63,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "玉山投信",
     "manager": "施沛昇",
     "index": "ICE TPEx 1-5年BB-CCC 級大型高息美元非投資等級債券指數",
@@ -47451,8 +46403,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.87,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "台新投信",
     "manager": "簡大為",
     "index": "ICE TPEx 1-5年BB-B級美國優息非投資等級債券指數",
@@ -47609,8 +46561,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.88,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "國泰投信",
     "manager": "陳韻竹",
     "index": "彭博TPEx 1-5年成熟市場明日之星收益優選票息美元非投資等級債券指數",
@@ -47767,8 +46719,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 9.95,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "街口投信",
     "manager": "張恩魁",
     "index": "ICE TPEx 1-5年期已開發市場高票息美元非投資等級債券指數",
@@ -47911,13 +46863,13 @@
     "date": "2026-12-15",
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "issuer": "東方匯理投信",
     "manager": "蘇傳宇",
     "index": "彭博TPEx 20-35年期AAA-A美元公司債指數",
     "type": "債券及固定收益ETF",
     "price": 9.85,
-    "priceFetchedAt": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
     "aum": "14.79 億元",
     "navHistory": [
       {
@@ -47963,8 +46915,8 @@
     "market": "上櫃",
     "source": "TWSE e添富/商品資訊、TPEx ETF訊息中心、TWSE OpenAPI",
     "price": 15.31,
-    "priceFetchedAt": "2026-12-25",
-    "asOf": "2026-12-25",
+    "priceFetchedAt": "2026-12-26",
+    "asOf": "2026-12-26",
     "issuer": "復華投信",
     "manager": "張正宇",
     "index": "無",
